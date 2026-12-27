@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1304" height="876" viewBox="-32 -64 1304 876" role="img" aria-label="bash-365 fleet: Who uses what">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1304" height="876"/>
+<text class="name" x="0" y="-30">bash-365 fleet: Who uses what</text>
+<path class="line" d="M208 46C276 46 276 178 344 178" marker-end="url(#tip)"/>
+<path class="line" d="M208 46C448 46 448 376 688 376" marker-end="url(#tip)"/>
+<path class="line" d="M208 46C276 46 276 442 344 442" marker-end="url(#tip)"/>
+<path class="line" d="M552 178C620 178 620 376 688 376" marker-end="url(#tip)"/>
+<path class="line" d="M896 376C964 376 964 376 1032 376" marker-end="url(#tip)"/>
+<path class="line" d="M896 376C964 376 964 244 1032 244" marker-end="url(#tip)"/>
+<path class="line" d="M896 112C964 112 964 244 1032 244" marker-end="url(#tip)"/>
+<path class="line" d="M896 244C964 244 964 244 1032 244" marker-end="url(#tip)"/>
+<path class="line" d="M208 442C276 442 276 442 344 442" marker-end="url(#tip)"/>
+<path class="line" d="M208 574C276 574 276 442 344 442" marker-end="url(#tip)"/>
+<path class="line" d="M208 310C448 310 448 508 688 508" marker-end="url(#tip)"/>
+<path class="line" d="M208 310C276 310 276 310 344 310" marker-end="url(#tip)"/>
+<path class="line" d="M208 178C448 178 448 376 688 376" marker-end="url(#tip)"/>
+<path class="line" d="M208 178C276 178 276 310 344 310" marker-end="url(#tip)"/>
+<path class="line" d="M552 310C620 310 620 508 688 508" marker-end="url(#tip)"/>
+<rect class="box compute" x="688" y="66" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="92">1984-bookstore</text>
+<text class="sub t-compute" x="702" y="110">django, python</text>
+<text class="sub" x="702" y="126">Scan, catalog, track, search,</text>
+<text class="sub" x="702" y="142">organize and analyze a …</text>
+<rect class="box compute" x="344" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="158">bash-365-apex</text>
+<text class="sub t-compute" x="358" y="176">html, github-pages</text>
+<text class="sub" x="358" y="192">Client-side redirect from the</text>
+<text class="sub" x="358" y="208">bash-365.com apex domain to www…</text>
+<rect class="box compute" x="688" y="330" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="356">bash-365.com</text>
+<text class="sub t-compute" x="702" y="374">python, jekyll</text>
+<text class="sub" x="702" y="390">BASH Consulting&#x27;s website, the</text>
+<text class="sub" x="702" y="406">pipeline that drafts its …</text>
+<rect class="box compute" x="0" y="688" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="714">bashos</text>
+<text class="sub t-compute" x="14" y="732">python, langgraph, opencode, ai</text>
+<text class="sub" x="14" y="748">Terminal-first AI runtime that</text>
+<text class="sub" x="14" y="764">routes Claude slash commands …</text>
+<rect class="box compute" x="0" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="422">csv-vscoode</text>
+<text class="sub t-compute" x="14" y="440">typescript, vscode</text>
+<text class="sub" x="14" y="456">CSV Grid Editor: a VS Code</text>
+<text class="sub" x="14" y="472">extension that edits CSV and TS…</text>
+<rect class="box compute" x="248" y="688" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="714">djangoerp</text>
+<text class="sub t-compute" x="262" y="732">django, python</text>
+<text class="sub" x="262" y="748">Modular Django REST ERP: double-</text>
+<text class="sub" x="262" y="764">entry accounting, inventory, …</text>
+<rect class="box compute" x="688" y="462" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="488">.github</text>
+<text class="sub t-compute" x="702" y="506">system</text>
+<text class="sub" x="702" y="522">BASH Consulting&#x27;s control plane:</text>
+<text class="sub" x="702" y="538">the registry of the …</text>
+<rect class="box compute" x="0" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="554">label-studio</text>
+<text class="sub t-compute" x="14" y="572">typescript, vscode</text>
+<text class="sub" x="14" y="588">Label Studio: offline VS Code</text>
+<text class="sub" x="14" y="604">extension to read, preview, …</text>
+<rect class="box compute" x="688" y="198" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="224">infra</text>
+<text class="sub t-compute" x="702" y="242">opentofu, azure</text>
+<text class="sub" x="702" y="258">OpenTofu for BASH Consulting&#x27;s</text>
+<text class="sub" x="702" y="274">IaaS platform, which is Azure …</text>
+<rect class="box compute" x="496" y="688" width="208" height="92" rx="6"/>
+<text class="name" x="510" y="714">posthog-xe</text>
+<text class="sub t-compute" x="510" y="732">docker-compose, posthog, clickh…</text>
+<text class="sub" x="510" y="748">Self-hosted PostHog on the XE</text>
+<text class="sub" x="510" y="764">node: the pinned hobby Compose …</text>
+<rect class="box compute" x="344" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="290">arch</text>
+<text class="sub t-compute" x="358" y="308">python, fastapi, react, typescr…</text>
+<text class="sub" x="358" y="324">The organization&#x27;s installation</text>
+<text class="sub" x="358" y="340">of arch, a fork that only adds …</text>
+<rect class="box people" x="0" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="26">Visitor</text>
+<text class="sub t-people" x="14" y="44">person</text>
+<text class="sub" x="14" y="60">A small business that looks for</text>
+<text class="sub" x="14" y="76">IT help, or somebody who uses …</text>
+<rect class="box people" x="0" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="290">Maintainer</text>
+<text class="sub t-people" x="14" y="308">person</text>
+<text class="sub" x="14" y="324">Looks after the repositories,</text>
+<text class="sub" x="14" y="340">and approves what agents …</text>
+<rect class="box people" x="0" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="158">AI agent</text>
+<text class="sub t-people" x="14" y="176">person</text>
+<text class="sub" x="14" y="192">Works on a repository after it</text>
+<text class="sub" x="14" y="208">has read what the rules and the…</text>
+<rect class="box compute ext" x="344" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="422">Extension marketplaces</text>
+<text class="sub t-compute" x="358" y="440">system</text>
+<text class="sub" x="358" y="456">The Visual Studio Marketplace</text>
+<text class="sub" x="358" y="472">and Open VSX, where people …</text>
+<rect class="box compute ext" x="1032" y="198" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="224">Microsoft Azure</text>
+<text class="sub t-compute" x="1046" y="242">system</text>
+<text class="sub" x="1046" y="258">Where the website, the review</text>
+<text class="sub" x="1046" y="274">copy of the bookstore and the …</text>
+<rect class="box compute ext" x="1032" y="330" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="356">bamr87/zer0-mistakes</text>
+<text class="sub t-compute" x="1046" y="374">system</text>
+<text class="sub" x="1046" y="390">The Jekyll theme of the website.</text>
+<rect class="tag" x="216" y="103" width="120" height="17" rx="3"/>
+<text class="sub" x="276" y="116" text-anchor="middle">types the address…</text>
+<rect class="tag" x="391" y="202" width="113" height="17" rx="3"/>
+<text class="sub" x="448" y="215" text-anchor="middle">reads the website</text>
+<rect class="tag" x="213" y="235" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="248" text-anchor="middle">installs an extens…</text>
+<rect class="tag" x="560" y="268" width="120" height="17" rx="3"/>
+<text class="sub" x="620" y="281" text-anchor="middle">sends visitors on…</text>
+<rect class="tag" x="944" y="367" width="39" height="17" rx="3"/>
+<text class="sub" x="964" y="380" text-anchor="middle">theme</text>
+<rect class="tag" x="914" y="301" width="101" height="17" rx="3"/>
+<text class="sub" x="964" y="314" text-anchor="middle">is hosted there</text>
+<rect class="tag" x="926" y="169" width="76" height="17" rx="3"/>
+<text class="sub" x="964" y="182" text-anchor="middle">review copy</text>
+<rect class="tag" x="901" y="235" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="248" text-anchor="middle">describes the plat…</text>
+<rect class="tag" x="213" y="433" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="446" text-anchor="middle">publishes the exte…</text>
+<rect class="tag" x="213" y="499" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="512" text-anchor="middle">publishes the exte…</text>
+<rect class="tag" x="388" y="400" width="120" height="17" rx="3"/>
+<text class="sub" x="448" y="413" text-anchor="middle">lists repositories</text>
+<rect class="tag" x="213" y="301" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="314" text-anchor="middle">reviews designs an…</text>
+<rect class="tag" x="342" y="268" width="213" height="17" rx="3"/>
+<text class="sub" x="448" y="281" text-anchor="middle">asks the org brain for rules and…</text>
+<rect class="tag" x="213" y="235" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="248" text-anchor="middle">asks how a reposit…</text>
+<rect class="tag" x="557" y="400" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="413" text-anchor="middle">which repositories…</text>
+</svg>

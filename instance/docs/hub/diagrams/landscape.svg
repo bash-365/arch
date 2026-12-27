@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="872" viewBox="-32 -64 768 872" role="img" aria-label=".github: Landscape">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="768" height="872"/>
+<text class="name" x="0" y="-30">.github: Landscape</text>
+<path class="line" d="M352 548C352 616 352 616 352 684" marker-end="url(#tip)"/>
+<path class="line" d="M352 92C352 274 352 274 352 456" marker-end="url(#tip)"/>
+<path class="line" d="M352 92C352 160 352 160 352 228" marker-end="url(#tip)"/>
+<path class="line" d="M104 320C104 388 352 388 352 456" marker-end="url(#tip)"/>
+<path class="line" d="M352 320C352 388 352 388 352 456" marker-end="url(#tip)"/>
+<path class="line" d="M352 320C352 502 352 502 352 684" marker-end="url(#tip)"/>
+<path class="line" d="M600 320C600 388 352 388 352 456" marker-end="url(#tip)"/>
+<rect class="box compute" x="248" y="456" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="482">.github</text>
+<text class="sub t-compute" x="262" y="500">system</text>
+<text class="sub" x="262" y="516">BASH Consulting&#x27;s control plane:</text>
+<text class="sub" x="262" y="532">the registry of the …</text>
+<rect class="box compute ext" x="248" y="684" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="710">bamr87/bamr87</text>
+<text class="sub t-compute" x="262" y="728">system</text>
+<text class="sub" x="262" y="744">The framework this instance is</text>
+<text class="sub" x="262" y="760">built with: its console, checks…</text>
+<rect class="box people" x="248" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="26">Maintainer</text>
+<text class="sub t-people" x="262" y="44">person</text>
+<text class="sub" x="262" y="60">Registers repositories, and runs</text>
+<text class="sub" x="262" y="76">the console on their own …</text>
+<rect class="box people" x="0" y="228" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="254">Visitor</text>
+<text class="sub t-people" x="14" y="272">person</text>
+<text class="sub" x="14" y="288">Opens the organization&#x27;s page on</text>
+<text class="sub" x="14" y="304">GitHub.</text>
+<rect class="box compute ext" x="248" y="228" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="254">Console</text>
+<text class="sub t-compute" x="262" y="272">system</text>
+<text class="sub" x="262" y="288">The framework&#x27;s console, started</text>
+<text class="sub" x="262" y="304">with this repository as its dat…</text>
+<rect class="box compute ext" x="496" y="228" width="208" height="92" rx="6"/>
+<text class="name" x="510" y="254">arch</text>
+<text class="sub t-compute" x="510" y="272">system</text>
+<text class="sub" x="510" y="288">The architecture studio of the</text>
+<text class="sub" x="510" y="304">organization. It reads the …</text>
+<rect class="tag" x="292" y="607" width="120" height="17" rx="3"/>
+<text class="sub" x="352" y="620" text-anchor="middle">instance-check.yml</text>
+<rect class="tag" x="292" y="265" width="120" height="17" rx="3"/>
+<text class="sub" x="352" y="278" text-anchor="middle">lists a repository</text>
+<rect class="tag" x="261" y="151" width="182" height="17" rx="3"/>
+<text class="sub" x="352" y="164" text-anchor="middle">looks after the repositories</text>
+<rect class="tag" x="119" y="379" width="219" height="17" rx="3"/>
+<text class="sub" x="228" y="392" text-anchor="middle">sees who this is and what there is</text>
+<rect class="tag" x="246" y="379" width="213" height="17" rx="3"/>
+<text class="sub" x="352" y="392" text-anchor="middle">which repositories to show, what…</text>
+<rect class="tag" x="302" y="493" width="101" height="17" rx="3"/>
+<text class="sub" x="352" y="506" text-anchor="middle">is a part of it</text>
+<rect class="tag" x="379" y="379" width="194" height="17" rx="3"/>
+<text class="sub" x="476" y="392" text-anchor="middle">which repositories to describe</text>
+</svg>

@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4856" height="888" viewBox="-32 -64 4856 888" role="img" aria-label="1984-bookstore: app components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="4856" height="888"/>
+<text class="name" x="0" y="-30">1984-bookstore: app components</text>
+<rect class="grp" x="344" y="0" width="4104" height="792" rx="6"/>
+<text class="name" x="358" y="26">1984-bookstore</text>
+<rect class="grp" x="716" y="44" width="3360" height="720" rx="6"/>
+<text class="name" x="730" y="70">app</text>
+<path class="line" d="M4076 404C4144 404 4144 140 4212 140" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4144 404 4144 272 4212 272" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4144 404 4144 404 4212 404" marker-end="url(#tip)"/>
+<path class="line" d="M1296 398C1364 398 1364 464 1432 464" marker-end="url(#tip)"/>
+<path class="line" d="M1296 398C1708 398 1708 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M3704 134C3772 134 3772 332 3840 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C1708 464 1708 332 1776 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C1880 464 1880 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2052 464 2052 332 2464 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2224 464 2224 332 2808 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2396 464 2396 200 3152 200" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2396 464 2396 332 3152 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2568 464 2568 398 3496 398" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2568 464 2568 266 3496 266" marker-end="url(#tip)"/>
+<path class="line" d="M1640 464C2396 464 2396 464 3152 464" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C2568 134 2568 332 3840 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C1364 134 1364 464 1432 464" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C1364 134 1364 332 1432 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C1536 134 1536 332 1776 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C1708 134 1708 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C2224 134 2224 200 3152 200" marker-end="url(#tip)"/>
+<path class="line" d="M1296 134C2396 134 2396 266 3496 266" marker-end="url(#tip)"/>
+<path class="line" d="M1984 332C2052 332 2052 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M2120 332C1880 332 1880 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M2120 332C2052 332 2052 332 1984 332" marker-end="url(#tip)"/>
+<path class="line" d="M2328 332C2396 332 2396 332 2464 332" marker-end="url(#tip)"/>
+<path class="line" d="M2328 332C2568 332 2568 332 2808 332" marker-end="url(#tip)"/>
+<path class="line" d="M2328 332C2740 332 2740 200 3152 200" marker-end="url(#tip)"/>
+<path class="line" d="M2328 332C2740 332 2740 332 3152 332" marker-end="url(#tip)"/>
+<path class="line" d="M2328 332C2912 332 2912 398 3496 398" marker-end="url(#tip)"/>
+<path class="line" d="M2328 332C2912 332 2912 266 3496 266" marker-end="url(#tip)"/>
+<path class="line" d="M2464 332C2052 332 2052 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M2464 332C2224 332 2224 332 1984 332" marker-end="url(#tip)"/>
+<path class="line" d="M2464 332C2396 332 2396 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M2672 332C2740 332 2740 332 2808 332" marker-end="url(#tip)"/>
+<path class="line" d="M2672 332C2912 332 2912 332 3152 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 530C2568 530 2568 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M3496 530C2912 530 2912 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 530C3256 530 3256 332 3016 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 530C3428 530 3428 332 3360 332" marker-end="url(#tip)"/>
+<path class="line" d="M2808 332C2224 332 2224 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M2808 332C2396 332 2396 332 1984 332" marker-end="url(#tip)"/>
+<path class="line" d="M2808 332C2568 332 2568 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M2808 332C2740 332 2740 332 2672 332" marker-end="url(#tip)"/>
+<path class="line" d="M3016 332C3084 332 3084 200 3152 200" marker-end="url(#tip)"/>
+<path class="line" d="M3016 332C3084 332 3084 332 3152 332" marker-end="url(#tip)"/>
+<path class="line" d="M3016 332C3084 332 3084 464 3152 464" marker-end="url(#tip)"/>
+<path class="line" d="M3360 200C3600 200 3600 332 3840 332" marker-end="url(#tip)"/>
+<path class="line" d="M3152 200C2396 200 2396 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M3152 200C2740 200 2740 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M3360 200C3428 200 3428 266 3496 266" marker-end="url(#tip)"/>
+<path class="line" d="M3152 332C2396 332 2396 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M3152 332C2568 332 2568 332 1984 332" marker-end="url(#tip)"/>
+<path class="line" d="M3152 332C2740 332 2740 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M3152 332C2912 332 2912 332 2672 332" marker-end="url(#tip)"/>
+<path class="line" d="M3360 332C3428 332 3428 530 3496 530" marker-end="url(#tip)"/>
+<path class="line" d="M3152 332C3084 332 3084 332 3016 332" marker-end="url(#tip)"/>
+<path class="line" d="M3360 332C3428 332 3428 398 3496 398" marker-end="url(#tip)"/>
+<path class="line" d="M3496 398C2568 398 2568 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M3496 398C2740 398 2740 332 1984 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 398C2912 398 2912 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 398C3084 398 3084 332 2672 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 398C3256 398 3256 332 3016 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 398C3428 398 3428 332 3360 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C1364 530 1364 464 1432 464" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C1536 530 1536 332 1776 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C1708 530 1708 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C1880 530 1880 332 2464 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C2396 530 2396 530 3496 530" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C2224 530 2224 332 3152 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C2396 530 2396 398 3496 398" marker-end="url(#tip)"/>
+<path class="line" d="M1296 530C2224 530 2224 464 3152 464" marker-end="url(#tip)"/>
+<path class="line" d="M3704 266C3772 266 3772 332 3840 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 266C2568 266 2568 464 1640 464" marker-end="url(#tip)"/>
+<path class="line" d="M3496 266C2740 266 2740 332 1984 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 266C2912 266 2912 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M3496 266C3428 266 3428 200 3360 200" marker-end="url(#tip)"/>
+<path class="line" d="M3152 464C2740 464 2740 332 2328 332" marker-end="url(#tip)"/>
+<path class="line" d="M3152 464C3084 464 3084 332 3016 332" marker-end="url(#tip)"/>
+<path class="line" d="M1640 200C1708 200 1708 332 1776 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C1364 266 1364 464 1432 464" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C1364 266 1364 332 1432 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C1536 266 1536 332 1776 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C1708 266 1708 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C1880 266 1880 332 2464 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C2052 266 2052 332 2808 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C2224 266 2224 200 3152 200" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C2224 266 2224 332 3152 332" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C2396 266 2396 398 3496 398" marker-end="url(#tip)"/>
+<path class="line" d="M1296 266C2396 266 2396 266 3496 266" marker-end="url(#tip)"/>
+<path class="line" d="M952 332C1020 332 1020 134 1088 134" marker-end="url(#tip)"/>
+<path class="line" d="M952 332C1536 332 1536 332 2120 332" marker-end="url(#tip)"/>
+<path class="line" d="M208 264C462 264 462 404 716 404" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4330 404 4330 66 4584 66" marker-end="url(#tip)"/>
+<path class="line" d="M4584 66C4330 66 4330 404 4076 404" marker-end="url(#tip)"/>
+<path class="line" d="M208 396C462 396 462 404 716 404" marker-end="url(#tip)"/>
+<path class="line" d="M4584 198C4330 198 4330 404 4076 404" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4330 404 4330 330 4584 330" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4330 404 4330 462 4584 462" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4330 404 4330 198 4584 198" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4330 404 4330 594 4584 594" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4330 404 4330 726 4584 726" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4144 404 4144 668 4212 668" marker-end="url(#tip)"/>
+<path class="line" d="M4076 404C4144 404 4144 536 4212 536" marker-end="url(#tip)"/>
+<path class="line" d="M208 528C462 528 462 404 716 404" marker-end="url(#tip)"/>
+<path class="line" d="M580 404C648 404 648 404 716 404" marker-end="url(#tip)"/>
+<rect class="box compute" x="3840" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="3854" y="312">accounts</text>
+<text class="sub t-compute" x="3854" y="330">Python</text>
+<rect class="box compute" x="1088" y="352" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="378">analytics</text>
+<text class="sub t-compute" x="1102" y="396">Python</text>
+<rect class="box compute" x="3496" y="88" width="208" height="92" rx="6"/>
+<text class="name" x="3510" y="114">api</text>
+<text class="sub t-compute" x="3510" y="132">Python</text>
+<rect class="box compute" x="744" y="644" width="208" height="92" rx="6"/>
+<text class="name" x="758" y="670">asgi</text>
+<text class="sub t-compute" x="758" y="688">Python</text>
+<rect class="box compute" x="1432" y="418" width="208" height="92" rx="6"/>
+<text class="name" x="1446" y="444">catalog</text>
+<text class="sub t-compute" x="1446" y="462">Python</text>
+<rect class="box compute" x="1432" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="1446" y="312">celery</text>
+<text class="sub t-compute" x="1446" y="330">Python</text>
+<text class="sub" x="1446" y="346">The task queue: Celery on Redis</text>
+<text class="sub" x="1446" y="362">(``REDIS_URL``). Without Redis,…</text>
+<rect class="box compute" x="1088" y="88" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="114">channels</text>
+<text class="sub t-compute" x="1102" y="132">Python</text>
+<text class="sub" x="1102" y="148">The sales channels: the shop&#x27;s</text>
+<text class="sub" x="1102" y="164">stock listed on Shopify, eBay, …</text>
+<rect class="box compute" x="1776" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="1790" y="312">conf</text>
+<text class="sub t-compute" x="1790" y="330">Python</text>
+<text class="sub" x="1790" y="346">The shop&#x27;s settings, read once</text>
+<text class="sub" x="1790" y="362">from the environment (and an …</text>
+<rect class="box compute" x="2120" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="2134" y="312">core</text>
+<text class="sub t-compute" x="2134" y="330">Python</text>
+<rect class="box compute" x="2464" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="312">enrich</text>
+<text class="sub t-compute" x="2478" y="330">Python</text>
+<text class="sub" x="2478" y="346">Metadata enrichment: providers</text>
+<text class="sub" x="2478" y="362">(Open Library, Google Books), …</text>
+<rect class="box compute" x="3496" y="484" width="208" height="92" rx="6"/>
+<text class="name" x="3510" y="510">graph</text>
+<text class="sub t-compute" x="3510" y="528">Python</text>
+<text class="sub" x="3510" y="544">Open Library and the shop as a</text>
+<text class="sub" x="3510" y="560">property graph (Neo4j), for …</text>
+<rect class="box compute" x="2808" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="2822" y="312">intake</text>
+<text class="sub t-compute" x="2822" y="330">Python</text>
+<rect class="box compute" x="3152" y="154" width="208" height="92" rx="6"/>
+<text class="name" x="3166" y="180">inventory</text>
+<text class="sub t-compute" x="3166" y="198">Python</text>
+<rect class="box compute" x="3152" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="3166" y="312">library</text>
+<text class="sub t-compute" x="3166" y="330">Python</text>
+<rect class="box compute" x="992" y="644" width="208" height="92" rx="6"/>
+<text class="name" x="1006" y="670">manage</text>
+<text class="sub t-compute" x="1006" y="688">Python</text>
+<text class="sub" x="1006" y="704">The ``bookstore`` command:</text>
+<text class="sub" x="1006" y="720">Django&#x27;s management commands, …</text>
+<rect class="box compute" x="3496" y="352" width="208" height="92" rx="6"/>
+<text class="name" x="3510" y="378">market</text>
+<text class="sub t-compute" x="3510" y="396">Python</text>
+<rect class="box compute" x="1088" y="484" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="510">mcp</text>
+<text class="sub t-compute" x="1102" y="528">Python</text>
+<text class="sub" x="1102" y="544">The MCP server (``bookstore-</text>
+<text class="sub" x="1102" y="560">mcp``): read-only tools over th…</text>
+<rect class="box compute" x="3496" y="220" width="208" height="92" rx="6"/>
+<text class="name" x="3510" y="246">sales</text>
+<text class="sub t-compute" x="3510" y="264">Python</text>
+<rect class="box compute" x="3152" y="418" width="208" height="92" rx="6"/>
+<text class="name" x="3166" y="444">scan</text>
+<text class="sub t-compute" x="3166" y="462">Python</text>
+<text class="sub" x="3166" y="478">Reading scans: barcode photos,</text>
+<text class="sub" x="3166" y="494">inventory-card text, the …</text>
+<rect class="box compute" x="1432" y="154" width="208" height="92" rx="6"/>
+<text class="name" x="1446" y="180">settings</text>
+<text class="sub t-compute" x="1446" y="198">Python</text>
+<text class="sub" x="1446" y="214">Django settings, built once from</text>
+<text class="sub" x="1446" y="230">the shop&#x27;s typed settings …</text>
+<rect class="box compute" x="1240" y="644" width="208" height="92" rx="6"/>
+<text class="name" x="1254" y="670">staff</text>
+<text class="sub t-compute" x="1254" y="688">Python</text>
+<rect class="box compute" x="1088" y="220" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="246">storefront</text>
+<text class="sub t-compute" x="1102" y="264">Python</text>
+<rect class="box compute" x="744" y="286" width="208" height="92" rx="6"/>
+<text class="name" x="758" y="312">urls</text>
+<text class="sub t-compute" x="758" y="330">Python</text>
+<text class="sub" x="758" y="346">The site: operations endpoints,</text>
+<text class="sub" x="758" y="362">the JSON API (``/api/v1``), the…</text>
+<rect class="box compute" x="1488" y="644" width="208" height="92" rx="6"/>
+<text class="name" x="1502" y="670">wsgi</text>
+<text class="sub t-compute" x="1502" y="688">Python</text>
+<rect class="box store" x="4212" y="94" width="208" height="92" rx="6"/>
+<text class="name" x="4226" y="120">db</text>
+<text class="sub t-store" x="4226" y="138">PostgreSQL</text>
+<text class="sub" x="4226" y="154">Holds the catalog, copies,</text>
+<text class="sub" x="4226" y="170">orders, customers, staff …</text>
+<rect class="box compute" x="4212" y="226" width="208" height="92" rx="6"/>
+<text class="name" x="4226" y="252">migrate</text>
+<text class="sub t-compute" x="4226" y="270">job</text>
+<text class="sub" x="4226" y="286">Updates the database schema,</text>
+<text class="sub" x="4226" y="302">then stops. The other container…</text>
+<rect class="box store" x="4212" y="358" width="208" height="92" rx="6"/>
+<text class="name" x="4226" y="384">redis</text>
+<text class="sub t-store" x="4226" y="402">Redis</text>
+<text class="sub" x="4226" y="418">Holds the task queue, the cache</text>
+<text class="sub" x="4226" y="434">and the rate limit counters. It…</text>
+<rect class="box store" x="4212" y="490" width="208" height="92" rx="6"/>
+<text class="name" x="4226" y="516">Uploaded files</text>
+<text class="sub t-store" x="4226" y="534">Docker volume</text>
+<text class="sub" x="4226" y="550">Photos and other uploads of the</text>
+<text class="sub" x="4226" y="566">shop, on a volume of the node.</text>
+<rect class="box store" x="4212" y="622" width="208" height="92" rx="6"/>
+<text class="name" x="4226" y="648">Open Library mirror</text>
+<text class="sub t-store" x="4226" y="666">SQLite</text>
+<text class="sub" x="4226" y="682">A read-only copy of Open Library</text>
+<text class="sub" x="4226" y="698">in one 29 GB file. Optional: it…</text>
+<rect class="box edge" x="372" y="358" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="384">Caddy (review)</text>
+<text class="sub t-edge" x="386" y="402">Caddy</text>
+<text class="sub" x="386" y="418">Ends TLS in front of the review</text>
+<text class="sub" x="386" y="434">copy, and asks reviewers for a …</text>
+<rect class="box edge ext" x="0" y="218" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="244">Reverse proxy</text>
+<text class="sub t-edge" x="14" y="262">gateway</text>
+<text class="sub" x="14" y="278">Runs on the fleet&#x27;s node, ends</text>
+<text class="sub" x="14" y="294">TLS and passes requests on to …</text>
+<rect class="box compute ext" x="4584" y="20" width="208" height="92" rx="6"/>
+<text class="name" x="4598" y="46">Stripe</text>
+<text class="sub t-compute" x="4598" y="64">system</text>
+<text class="sub" x="4598" y="80">Takes card payments on its own</text>
+<text class="sub" x="4598" y="96">page and calculates tax. Card …</text>
+<rect class="box compute ext" x="0" y="350" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="376">Shopify</text>
+<text class="sub t-compute" x="14" y="394">system</text>
+<text class="sub" x="14" y="410">A sales channel: listings go</text>
+<text class="sub" x="14" y="426">out, orders come back.</text>
+<rect class="box compute ext" x="4584" y="152" width="208" height="92" rx="6"/>
+<text class="name" x="4598" y="178">eBay</text>
+<text class="sub t-compute" x="4598" y="196">system</text>
+<text class="sub" x="4598" y="212">A sales channel, and a source of</text>
+<text class="sub" x="4598" y="228">market prices.</text>
+<rect class="box compute ext" x="4584" y="284" width="208" height="92" rx="6"/>
+<text class="name" x="4598" y="310">Open Library</text>
+<text class="sub t-compute" x="4598" y="328">system</text>
+<text class="sub" x="4598" y="344">Book data, covers and links to</text>
+<text class="sub" x="4598" y="360">price offers. No key needed.</text>
+<rect class="box compute ext" x="4584" y="416" width="208" height="92" rx="6"/>
+<text class="name" x="4598" y="442">Google Books</text>
+<text class="sub t-compute" x="4598" y="460">system</text>
+<text class="sub" x="4598" y="476">Second source of book data, used</text>
+<text class="sub" x="4598" y="492">when Open Library has nothing …</text>
+<rect class="box compute ext" x="4584" y="548" width="208" height="92" rx="6"/>
+<text class="name" x="4598" y="574">Claude API</text>
+<text class="sub t-compute" x="4598" y="592">system</text>
+<text class="sub" x="4598" y="608">Answers customers&#x27; questions</text>
+<text class="sub" x="4598" y="624">about books when it is chosen a…</text>
+<rect class="box compute ext" x="4584" y="680" width="208" height="92" rx="6"/>
+<text class="name" x="4598" y="706">Ollama</text>
+<text class="sub t-compute" x="4598" y="724">model</text>
+<text class="sub" x="4598" y="740">Makes the vectors for search by</text>
+<text class="sub" x="4598" y="756">meaning and can answer …</text>
+<rect class="box compute ext" x="0" y="482" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="508">ocrmd</text>
+<text class="sub t-compute" x="14" y="526">system</text>
+<text class="sub" x="14" y="542">Scans book pages and sends their</text>
+<text class="sub" x="14" y="558">text to the shop.</text>
+<rect class="tag" x="4081" y="263" width="126" height="17" rx="3"/>
+<text class="sub" x="4144" y="276" text-anchor="middle">reads and writes t…</text>
+<rect class="tag" x="4094" y="329" width="101" height="17" rx="3"/>
+<text class="sub" x="4144" y="342" text-anchor="middle">starts after it</text>
+<rect class="tag" x="4081" y="395" width="126" height="17" rx="3"/>
+<text class="sub" x="4144" y="408" text-anchor="middle">queues work, cache…</text>
+<rect class="tag" x="402" y="325" width="120" height="17" rx="3"/>
+<text class="sub" x="462" y="338" text-anchor="middle">passes requests on</text>
+<rect class="tag" x="4236" y="226" width="188" height="17" rx="3"/>
+<text class="sub" x="4330" y="239" text-anchor="middle">creates checkouts and refunds</text>
+<rect class="tag" x="4245" y="226" width="169" height="17" rx="3"/>
+<text class="sub" x="4330" y="239" text-anchor="middle">reports payments (webhook)</text>
+<rect class="tag" x="384" y="391" width="157" height="17" rx="3"/>
+<text class="sub" x="462" y="404" text-anchor="middle">reports orders (webhook)</text>
+<rect class="tag" x="4221" y="292" width="219" height="17" rx="3"/>
+<text class="sub" x="4330" y="305" text-anchor="middle">reports deleted accounts (webhook)</text>
+<rect class="tag" x="4248" y="358" width="163" height="17" rx="3"/>
+<text class="sub" x="4330" y="371" text-anchor="middle">looks up books and covers</text>
+<rect class="tag" x="4283" y="424" width="95" height="17" rx="3"/>
+<text class="sub" x="4330" y="437" text-anchor="middle">looks up books</text>
+<rect class="tag" x="4236" y="292" width="188" height="17" rx="3"/>
+<text class="sub" x="4330" y="305" text-anchor="middle">reads market prices (command)</text>
+<rect class="tag" x="4221" y="490" width="219" height="17" rx="3"/>
+<text class="sub" x="4330" y="503" text-anchor="middle">answers questions about books (op…</text>
+<rect class="tag" x="4221" y="556" width="219" height="17" rx="3"/>
+<text class="sub" x="4330" y="569" text-anchor="middle">makes vectors and answers (option…</text>
+<rect class="tag" x="4081" y="527" width="126" height="17" rx="3"/>
+<text class="sub" x="4144" y="540" text-anchor="middle">looks up books off…</text>
+<rect class="tag" x="4097" y="461" width="95" height="17" rx="3"/>
+<text class="sub" x="4144" y="474" text-anchor="middle">stores uploads</text>
+<rect class="tag" x="399" y="457" width="126" height="17" rx="3"/>
+<text class="sub" x="462" y="470" text-anchor="middle">sends scanned pages</text>
+</svg>

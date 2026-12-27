@@ -1,0 +1,414 @@
+# The repositories of BASH Consulting, read from the registry in bash-365/.github. Compare: tools/instance.sh refresh
+schema: arch-model/v1
+name: bash-365 fleet
+description: Every public repository of the bash-365 organization, and what each takes from the others and 
+  from outside.
+owner: BASH Consulting
+elements:
+  - id: 1984-bookstore
+    kind: system
+    type: system
+    name: 1984-bookstore
+    description: "Scan, catalog, track, search, organize and analyze a bookstore's stock: barcode and inventory-card
+      intake, Open Library matching with a review queue, a web app and an API."
+    technology: django, python
+    tags:
+      - full-stack-ai
+    url: https://github.com/bash-365/1984-bookstore
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/1984-bookstore
+    design: 1984-bookstore
+  - id: bash-365-apex
+    kind: system
+    type: system
+    name: bash-365-apex
+    description: Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages for 
+      BASH Consulting.
+    technology: html, github-pages
+    tags:
+      - docs
+    url: https://bash-365.com
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/bash-365-apex
+    design: bash-365-apex
+  - id: bash-365-com
+    kind: system
+    type: system
+    name: bash-365.com
+    description: "BASH Consulting's website, the pipeline that drafts its content, and the org brain: what agents
+      ask before they change a repository of the organization."
+    technology: python, jekyll
+    tags:
+      - docs
+    url: https://www.bash-365.com/
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/bash-365.com
+    design: bash-365-com
+  - id: bashos
+    kind: system
+    type: system
+    name: bashos
+    description: Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto 
+      the OpenCode engine.
+    technology: python, langgraph, opencode, ai
+    tags:
+      - dev-tools
+    url: https://github.com/bash-365/bashos
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/bashos
+    design: bashos
+  - id: csv-vscoode
+    kind: system
+    type: system
+    name: csv-vscoode
+    description: 'CSV Grid Editor: a VS Code extension that edits CSV and TSV files in a spreadsheet grid, with
+      Excel-style filters, SQL queries and re-runnable pipelines.'
+    technology: typescript, vscode
+    tags:
+      - dev-tools
+    url: https://apps.bash-365.com/csv-vscode/
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/csv-vscoode
+    design: csv-vscoode
+  - id: djangoerp
+    kind: system
+    type: system
+    name: djangoerp
+    description: 'Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing
+      and MRP planning.'
+    technology: django, python
+    tags:
+      - full-stack-ai
+    url: https://github.com/bash-365/djangoerp
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/djangoerp
+    design: djangoerp
+  - id: framework
+    kind: system
+    type: system
+    name: bamr87/bamr87
+    description: "The fleet's hub, bamr87/bamr87: the framework this organization's control plane is built with,
+      and the shared workflows that its repositories call."
+    external: true
+    url: https://github.com/bamr87/bamr87
+    source: .github/_data/fleet.yml
+    properties:
+      repo: bamr87/bamr87
+  - id: hub
+    kind: system
+    type: system
+    name: .github
+    description: "BASH Consulting's control plane: the registry of the organization's repositories, its settings
+      and its profile."
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/.github
+    design: hub
+    url: https://github.com/bash-365/.github
+  - id: label-studio
+    kind: system
+    type: system
+    name: label-studio
+    description: 'Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and
+      EPL2 thermal labels.'
+    technology: typescript, vscode
+    tags:
+      - dev-tools
+    url: https://github.com/bash-365/label-studio
+    source: .github/_data/projects.yml
+    properties:
+      repo: bash-365/label-studio
+    design: label-studio
+  - id: infra
+    kind: system
+    type: system
+    name: infra
+    description: OpenTofu for BASH Consulting's IaaS platform, which is Azure today.
+    technology: opentofu, azure
+    status: planned
+    url: https://github.com/bash-365/infra
+    properties:
+      repo: bash-365/infra
+    design: infra
+  - id: posthog-xe
+    kind: system
+    type: system
+    name: posthog-xe
+    description: 'Self-hosted PostHog on the XE node: the pinned hobby Compose stack, env templates, PostgreSQL
+      and ClickHouse backups, monitoring notes and a rollback runbook.'
+    technology: docker-compose, posthog, clickhouse, postgresql
+    tags: [dev-tools]
+    url: https://github.com/bash-365/posthog-xe
+    properties:
+      repo: bash-365/posthog-xe
+    design: posthog-xe
+  - id: arch
+    kind: system
+    type: system
+    name: arch
+    description: The organization's installation of arch, a fork that only adds these designs. It reads every 
+      repository and publishes one site about all of them.
+    technology: python, fastapi, react, typescript
+    tags:
+      - dev-tools
+    url: https://github.com/bash-365/arch
+    properties:
+      upstream: bamr87/arch
+  - id: visitor
+    kind: person
+    type: user
+    name: Visitor
+    description: A small business that looks for IT help, or somebody who uses one of the tools.
+    zone: public
+  - id: maintainer
+    kind: person
+    type: user
+    name: Maintainer
+    description: Looks after the repositories, and approves what agents propose.
+  - id: agent
+    kind: person
+    type: user
+    name: AI agent
+    description: Works on a repository after it has read what the rules and the design are.
+  - id: marketplaces
+    kind: system
+    type: system
+    name: Extension marketplaces
+    description: The Visual Studio Marketplace and Open VSX, where people install the two extensions from.
+    external: true
+    zone: public
+  - id: azure
+    kind: system
+    type: system
+    name: Microsoft Azure
+    description: Where the website, the review copy of the bookstore and the coming platform run.
+    external: true
+  - id: theme
+    kind: system
+    type: system
+    name: bamr87/zer0-mistakes
+    description: The Jekyll theme of the website.
+    external: true
+    url: https://github.com/bamr87/zer0-mistakes
+    properties:
+      repo: bamr87/zer0-mistakes
+relations:
+  - from: 1984-bookstore
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: 1984-bookstore/.github/workflows/ci.yml
+  - from: bash-365-apex
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: bash-365-apex/.github/workflows/ci.yml
+  - from: bash-365-com
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: bash-365.com/.github/workflows/ci.yml
+  - from: bashos
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: bashos/.github/workflows/ci.yml
+  - from: csv-vscoode
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: csv-vscoode/.github/workflows/ci.yml
+  - from: djangoerp
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: djangoerp/.github/workflows/ci.yml
+  - from: hub
+    to: framework
+    kind: depends
+    label: framework
+    technology: v2
+    source: .github/_data/fleet.yml
+  - from: label-studio
+    to: framework
+    label: shared CI
+    technology: GitHub Actions
+    source: label-studio/.github/workflows/conformance.yml
+  - from: visitor
+    to: bash-365-apex
+    label: types the address without www
+    technology: HTTPS
+  - from: visitor
+    to: bash-365-com
+    label: reads the website
+    technology: HTTPS
+  - from: visitor
+    to: marketplaces
+    label: installs an extension
+  - from: bash-365-apex
+    to: bash-365-com
+    label: sends visitors on to it
+    technology: HTTPS
+  - from: bash-365-com
+    to: theme
+    kind: depends
+    label: theme
+    technology: Jekyll
+  - from: bash-365-com
+    to: azure
+    label: is hosted there
+    technology: Azure Static Web Apps
+  - from: 1984-bookstore
+    to: azure
+    label: review copy
+    technology: OpenTofu
+  - from: infra
+    to: azure
+    kind: writes
+    label: describes the platform
+    technology: OpenTofu
+  - from: csv-vscoode
+    to: marketplaces
+    kind: writes
+    label: publishes the extension
+    technology: GitHub Actions
+  - from: label-studio
+    to: marketplaces
+    kind: writes
+    label: publishes the extension
+    technology: GitHub Actions
+  - from: maintainer
+    to: hub
+    label: lists repositories
+    technology: pull request
+  - from: maintainer
+    to: arch
+    label: reviews designs and decisions
+  - from: agent
+    to: bash-365-com
+    label: asks the org brain for rules and notes
+    technology: MCP
+  - from: agent
+    to: arch
+    label: asks how a repository is built
+    technology: MCP
+  - from: arch
+    to: hub
+    kind: reads
+    label: which repositories there are
+    technology: git
+views:
+  - id: landscape
+    name: Who uses what
+    kind: custom
+    include:
+      - 1984-bookstore
+      - bash-365-apex
+      - bash-365-com
+      - bashos
+      - csv-vscoode
+      - djangoerp
+      - hub
+      - label-studio
+      - infra
+      - posthog-xe
+      - arch
+      - visitor
+      - maintainer
+      - agent
+      - marketplaces
+      - azure
+      - theme
+  - id: shared
+    name: What the repositories share
+    kind: custom
+    include:
+      - 1984-bookstore
+      - bash-365-apex
+      - bash-365-com
+      - bashos
+      - csv-vscoode
+      - djangoerp
+      - hub
+      - label-studio
+      - infra
+      - posthog-xe
+      - framework
+      - theme
+decisions:
+  - id: arch-in-a-fork
+    title: Install arch as a fork that only adds a folder
+    date: '2026-12-26'
+    context: The maintainer asked for arch in this organization, with the organization's own designs. Rule 10 
+      of the org's operating rules says that shared things are used by reference, and that a deliberate fork 
+      is declared. The hub's ADR 0011 prefers instances without a copy of the code too.
+    options:
+      - A fork that adds the folder `instance/` and changes nothing else.
+      - The designs in `bash-365/.github`, and arch used by reference from there.
+      - The designs in `bamr87/arch`, with those of the rest of the fleet.
+    decision: Take the first option, and declare it here. The studio, the command line, the checks and the 
+      site work without any setting, because the folder is in the place where they look.
+    consequences: The fork has to be synced to get what is new, which cannot conflict as long as only 
+      `instance/` is changed here. A change to arch itself goes to bamr87/arch. If a copy of the code turns 
+      out to be one repository too many, `instance/` can move to `bash-365/.github` as it is.
+    elements:
+      - arch
+      - hub
+  - id: one-list-of-repositories
+    title: Keep one list of the organization's repositories
+    date: '2026-12-26'
+    context: 'The organization has 11 public repositories. The registry in `bash-365/.github` lists 7 of them: not
+      `posthog-xe`, `infra` and `arch`, nor itself. `_data/org/repos.yml` in `bash-365/bash-365.com`, which the
+      org brain reads, lists 6: not `1984-bookstore`, `djangoerp`, `infra`, `posthog-xe` and `arch`. An agent that
+      asks about one of the missing ones gets no answer.'
+    options:
+      - The registry in `bash-365/.github` is the list. The brain reads it, and keeps only what is its own, 
+        such as the sources of a repository.
+      - Two lists, and a check that they name the same repositories.
+    decision: 'Take the first option. First add the missing rows: a pull request for `infra` is open already.'
+    consequences: A new repository is registered once, and the brain, the console and this landscape all know 
+      it. The brain's reader has to learn the format of the registry.
+    elements:
+      - hub
+      - bash-365-com
+      - infra
+      - posthog-xe
+      - arch
+  - id: one-architecture-site
+    title: Show the architecture of every repository in one site, here
+    date: '2026-12-26'
+    context: 'Three repositories have a GitHub Pages site already: `csv-vscoode`, `label-studio` and `bashos`. Seven
+      have none. The architecture, the documents and the decisions of each should be public in one form.'
+    options:
+      - One site here with a part for each repository, and a link from each README to its part.
+      - Arch's workflow in the repositories without a site, and its action in the build of the other three.
+    decision: Start with the first option, because it needs no change in ten repositories. A repository that 
+      wants its architecture at its own address, or a report on its pull requests, adds the workflow or the 
+      action from this fork.
+    consequences: There is one build and one setting to look after. The site is as current as its last run, so
+      it runs once a week besides every change here. A repository gets no report on its pull requests until it
+      adds the workflow.
+    elements:
+      - arch
+      - csv-vscoode
+      - label-studio
+      - bashos
+qualities:
+  - id: designs-are-true
+    attribute: maintainability
+    scenario: A repository changes, and its design does not.
+    measure: '`tools/instance.sh refresh` names every difference, in all repositories.'
+    elements:
+      - arch
+  - id: only-public
+    attribute: security
+    scenario: Somebody registers a private repository.
+    measure: "Nothing of it gets here: the code is read without anybody's credentials (tools/instance.sh)."
+    elements:
+      - arch

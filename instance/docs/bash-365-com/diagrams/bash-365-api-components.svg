@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1016" viewBox="-32 -64 768 1016" role="img" aria-label="bash-365.com: bash-365-api components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="768" height="1016"/>
+<text class="name" x="0" y="-30">bash-365.com: bash-365-api components</text>
+<rect class="grp" x="192" y="0" width="320" height="692" rx="6"/>
+<text class="name" x="206" y="26">bash-365.com</text>
+<rect class="grp" x="220" y="272" width="264" height="392" rx="6"/>
+<text class="name" x="234" y="298">bash-365-api</text>
+<path class="line" d="M352 408C352 476 352 476 352 544" marker-end="url(#tip)"/>
+<path class="line" d="M352 136C352 204 352 204 352 272" marker-end="url(#tip)"/>
+<path class="line" d="M352 664C352 746 352 746 352 828" marker-end="url(#tip)"/>
+<path class="line" d="M352 664C352 746 600 746 600 828" marker-end="url(#tip)"/>
+<path class="line" d="M352 664C352 746 104 746 104 828" marker-end="url(#tip)"/>
+<rect class="box compute" x="248" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="342">functions</text>
+<text class="sub t-compute" x="262" y="360">JavaScript</text>
+<rect class="box compute" x="248" y="544" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="570">lib</text>
+<text class="sub t-compute" x="262" y="588">JavaScript</text>
+<rect class="box edge" x="248" y="44" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="70">jekyll</text>
+<text class="sub t-edge" x="262" y="88">Jekyll</text>
+<text class="sub" x="262" y="104">The public site of BASH</text>
+<text class="sub" x="262" y="120">Consulting: services, articles …</text>
+<rect class="box compute ext" x="0" y="828" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="854">Azure Static Web Apps</text>
+<text class="sub t-compute" x="14" y="872">system</text>
+<text class="sub" x="14" y="888">Serves the site and runs its</text>
+<text class="sub" x="14" y="904">functions on the same host.</text>
+<rect class="box compute ext" x="248" y="828" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="854">Anthropic API</text>
+<text class="sub t-compute" x="262" y="872">system</text>
+<text class="sub" x="262" y="888">Claude models behind the chat</text>
+<text class="sub" x="262" y="904">and the content lanes.</text>
+<rect class="box compute ext" x="496" y="828" width="208" height="92" rx="6"/>
+<text class="name" x="510" y="854">GitHub API</text>
+<text class="sub t-compute" x="510" y="872">system</text>
+<text class="sub" x="510" y="888">Holds the repository, its pull</text>
+<text class="sub" x="510" y="904">requests and its issues. The …</text>
+<rect class="tag" x="243" y="195" width="219" height="17" rx="3"/>
+<text class="sub" x="352" y="208" text-anchor="middle">sends chat and reports, in the Az…</text>
+<rect class="tag" x="292" y="737" width="120" height="17" rx="3"/>
+<text class="sub" x="352" y="750" text-anchor="middle">asks for an answer</text>
+<rect class="tag" x="429" y="737" width="95" height="17" rx="3"/>
+<text class="sub" x="476" y="750" text-anchor="middle">files an issue</text>
+<rect class="tag" x="202" y="737" width="51" height="17" rx="3"/>
+<text class="sub" x="228" y="750" text-anchor="middle">runs on</text>
+</svg>

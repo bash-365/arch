@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2984" height="980" viewBox="-32 -64 2984 980" role="img" aria-label="1984-bookstore: Containers">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="2984" height="980"/>
+<text class="name" x="0" y="-30">1984-bookstore: Containers</text>
+<rect class="grp" x="688" y="16" width="1640" height="852" rx="6"/>
+<text class="name" x="702" y="42">1984-bookstore</text>
+<path class="line" d="M1612 238C1852 238 1852 304 2092 304" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C1680 238 1680 370 1748 370" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C1852 238 1852 436 2092 436" marker-end="url(#tip)"/>
+<path class="line" d="M1612 370C1852 370 1852 304 2092 304" marker-end="url(#tip)"/>
+<path class="line" d="M1612 370C1680 370 1680 370 1748 370" marker-end="url(#tip)"/>
+<path class="line" d="M1612 370C1852 370 1852 436 2092 436" marker-end="url(#tip)"/>
+<path class="line" d="M1956 370C2024 370 2024 304 2092 304" marker-end="url(#tip)"/>
+<path class="line" d="M1956 370C2024 370 2024 436 2092 436" marker-end="url(#tip)"/>
+<path class="line" d="M924 794C1694 794 1694 46 2464 46" marker-end="url(#tip)"/>
+<path class="line" d="M924 794C1694 794 1694 178 2464 178" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C1852 502 1852 304 2092 304" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C1680 502 1680 370 1748 370" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C1852 502 1852 436 2092 436" marker-end="url(#tip)"/>
+<path class="line" d="M208 376C276 376 276 574 344 574" marker-end="url(#tip)"/>
+<path class="line" d="M208 508C276 508 276 574 344 574" marker-end="url(#tip)"/>
+<path class="line" d="M552 574C978 574 978 238 1404 238" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C2038 238 2038 310 2464 310" marker-end="url(#tip)"/>
+<path class="line" d="M2464 310C2038 310 2038 238 1612 238" marker-end="url(#tip)"/>
+<path class="line" d="M2464 442C2038 442 2038 238 1612 238" marker-end="url(#tip)"/>
+<path class="line" d="M2464 574C2038 574 2038 238 1612 238" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C2038 502 2038 442 2464 442" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C2038 502 2038 574 2464 574" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C2038 502 2038 706 2464 706" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C2038 502 2038 838 2464 838" marker-end="url(#tip)"/>
+<path class="line" d="M1612 502C2162 502 2162 706 2712 706" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C2162 238 2162 46 2712 46" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C2162 238 2162 178 2712 178" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C2038 238 2038 574 2464 574" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C2162 238 2162 310 2712 310" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C2162 238 2162 442 2712 442" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C1680 238 1680 502 1748 502" marker-end="url(#tip)"/>
+<path class="line" d="M1612 238C1680 238 1680 238 1748 238" marker-end="url(#tip)"/>
+<path class="line" d="M552 310C978 310 978 238 1404 238" marker-end="url(#tip)"/>
+<path class="line" d="M1612 634C1680 634 1680 502 1748 502" marker-end="url(#tip)"/>
+<path class="line" d="M1612 634C2162 634 2162 574 2712 574" marker-end="url(#tip)"/>
+<path class="line" d="M1612 634C1852 634 1852 304 2092 304" marker-end="url(#tip)"/>
+<path class="line" d="M1612 106C1852 106 1852 304 2092 304" marker-end="url(#tip)"/>
+<path class="line" d="M1612 106C1680 106 1680 238 1748 238" marker-end="url(#tip)"/>
+<path class="line" d="M1612 106C2162 106 2162 838 2712 838" marker-end="url(#tip)"/>
+<path class="line" d="M1268 370C1336 370 1336 238 1404 238" marker-end="url(#tip)"/>
+<path class="line" d="M552 442C806 442 806 370 1060 370" marker-end="url(#tip)"/>
+<path class="line" d="M924 370C992 370 992 370 1060 370" marker-end="url(#tip)"/>
+<rect class="box compute" x="1404" y="192" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="218">app</text>
+<text class="sub t-compute" x="1418" y="236">Python, Django</text>
+<text class="sub" x="1418" y="252">Serves the online store, the</text>
+<text class="sub" x="1418" y="268">staff app with the till, and th…</text>
+<rect class="box compute" x="1404" y="324" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="350">beat</text>
+<text class="sub t-compute" x="1418" y="368">worker</text>
+<text class="sub" x="1418" y="384">Starts the timed work: expired</text>
+<text class="sub" x="1418" y="400">holds every minute, channel …</text>
+<rect class="box compute" x="716" y="748" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="774">CI</text>
+<text class="sub t-compute" x="730" y="792">GitHub Actions</text>
+<text class="sub" x="730" y="808">Automation on GitHub, started by</text>
+<text class="sub" x="730" y="824">push, pull request, workflow …</text>
+<rect class="box store" x="2092" y="258" width="208" height="92" rx="6"/>
+<text class="name" x="2106" y="284">db</text>
+<text class="sub t-store" x="2106" y="302">PostgreSQL</text>
+<text class="sub" x="2106" y="318">Holds the catalog, copies,</text>
+<text class="sub" x="2106" y="334">orders, customers, staff …</text>
+<rect class="box compute" x="1748" y="324" width="208" height="92" rx="6"/>
+<text class="name" x="1762" y="350">migrate</text>
+<text class="sub t-compute" x="1762" y="368">job</text>
+<text class="sub" x="1762" y="384">Updates the database schema,</text>
+<text class="sub" x="1762" y="400">then stops. The other container…</text>
+<rect class="box store" x="2092" y="390" width="208" height="92" rx="6"/>
+<text class="name" x="2106" y="416">redis</text>
+<text class="sub t-store" x="2106" y="434">Redis</text>
+<text class="sub" x="2106" y="450">Holds the task queue, the cache</text>
+<text class="sub" x="2106" y="466">and the rate limit counters. It…</text>
+<rect class="box compute" x="1404" y="456" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="482">worker</text>
+<text class="sub t-compute" x="1418" y="500">worker</text>
+<text class="sub" x="1418" y="516">Runs background work with</text>
+<text class="sub" x="1418" y="532">Celery: channel listings, …</text>
+<rect class="box store" x="1748" y="192" width="208" height="92" rx="6"/>
+<text class="name" x="1762" y="218">Uploaded files</text>
+<text class="sub t-store" x="1762" y="236">Docker volume</text>
+<text class="sub" x="1762" y="252">Photos and other uploads of the</text>
+<text class="sub" x="1762" y="268">shop, on a volume of the node.</text>
+<rect class="box store" x="1748" y="456" width="208" height="92" rx="6"/>
+<text class="name" x="1762" y="482">Open Library mirror</text>
+<text class="sub t-store" x="1762" y="500">SQLite</text>
+<text class="sub" x="1762" y="516">A read-only copy of Open Library</text>
+<text class="sub" x="1762" y="532">in one 29 GB file. Optional: it…</text>
+<rect class="box edge" x="1404" y="588" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="614">MCP server</text>
+<text class="sub t-edge" x="1418" y="632">Python, MCP over stdio</text>
+<text class="sub" x="1418" y="648">Gives agents read-only tools</text>
+<text class="sub" x="1418" y="664">over the Open Library mirror, …</text>
+<rect class="box compute" x="1404" y="60" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="86">Backup</text>
+<text class="sub t-compute" x="1418" y="104">Shell, pg_dump</text>
+<text class="sub" x="1418" y="120">Dumps the database and packs the</text>
+<text class="sub" x="1418" y="136">uploads on the node. Copies the…</text>
+<rect class="box edge" x="1060" y="324" width="208" height="92" rx="6"/>
+<text class="name" x="1074" y="350">Caddy (review)</text>
+<text class="sub t-edge" x="1074" y="368">Caddy</text>
+<text class="sub" x="1074" y="384">Ends TLS in front of the review</text>
+<text class="sub" x="1074" y="400">copy, and asks reviewers for a …</text>
+<rect class="box compute" x="716" y="324" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="350">Review machine</text>
+<text class="sub t-compute" x="730" y="368">Azure VM</text>
+<text class="sub" x="730" y="384">One Ubuntu machine with the same</text>
+<text class="sub" x="730" y="400">containers as production, to …</text>
+<rect class="box compute ext" x="2464" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="26">bamr87/bamr87</text>
+<text class="sub t-compute" x="2478" y="44">system</text>
+<text class="sub" x="2478" y="60">The fleet&#x27;s hub. Its shared</text>
+<text class="sub" x="2478" y="76">workflows run in this …</text>
+<rect class="box compute ext" x="2464" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="158">bamr87/.github</text>
+<text class="sub t-compute" x="2478" y="176">system</text>
+<text class="sub" x="2478" y="192">The fleet&#x27;s shared release and</text>
+<text class="sub" x="2478" y="208">publish workflows.</text>
+<rect class="box people" x="0" y="330" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="356">Customer</text>
+<text class="sub t-people" x="14" y="374">person</text>
+<text class="sub" x="14" y="390">Browses, buys, asks about books</text>
+<text class="sub" x="14" y="406">and keeps a list of wanted …</text>
+<rect class="box people" x="0" y="462" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="488">Shop staff</text>
+<text class="sub t-people" x="14" y="506">person</text>
+<text class="sub" x="14" y="522">Catalogs books, runs the till,</text>
+<text class="sub" x="14" y="538">ships orders and manages …</text>
+<rect class="box edge ext" x="344" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="554">Reverse proxy</text>
+<text class="sub t-edge" x="358" y="572">gateway</text>
+<text class="sub" x="358" y="588">Runs on the fleet&#x27;s node, ends</text>
+<text class="sub" x="358" y="604">TLS and passes requests on to …</text>
+<rect class="box compute ext" x="2464" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="290">Stripe</text>
+<text class="sub t-compute" x="2478" y="308">system</text>
+<text class="sub" x="2478" y="324">Takes card payments on its own</text>
+<text class="sub" x="2478" y="340">page and calculates tax. Card …</text>
+<rect class="box compute ext" x="2464" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="422">Shopify</text>
+<text class="sub t-compute" x="2478" y="440">system</text>
+<text class="sub" x="2478" y="456">A sales channel: listings go</text>
+<text class="sub" x="2478" y="472">out, orders come back.</text>
+<rect class="box compute ext" x="2464" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="554">eBay</text>
+<text class="sub t-compute" x="2478" y="572">system</text>
+<text class="sub" x="2478" y="588">A sales channel, and a source of</text>
+<text class="sub" x="2478" y="604">market prices.</text>
+<rect class="box compute ext" x="2464" y="660" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="686">AbeBooks</text>
+<text class="sub t-compute" x="2478" y="704">system</text>
+<text class="sub" x="2478" y="720">A sales channel: inventory goes</text>
+<text class="sub" x="2478" y="736">out, orders come back.</text>
+<rect class="box compute ext" x="2464" y="792" width="208" height="92" rx="6"/>
+<text class="name" x="2478" y="818">Biblio</text>
+<text class="sub t-compute" x="2478" y="836">system</text>
+<text class="sub" x="2478" y="852">A sales channel fed by file</text>
+<text class="sub" x="2478" y="868">uploads.</text>
+<rect class="box compute ext" x="2712" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="26">Open Library</text>
+<text class="sub t-compute" x="2726" y="44">system</text>
+<text class="sub" x="2726" y="60">Book data, covers and links to</text>
+<text class="sub" x="2726" y="76">price offers. No key needed.</text>
+<rect class="box compute ext" x="2712" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="158">Google Books</text>
+<text class="sub t-compute" x="2726" y="176">system</text>
+<text class="sub" x="2726" y="192">Second source of book data, used</text>
+<text class="sub" x="2726" y="208">when Open Library has nothing …</text>
+<rect class="box compute ext" x="2712" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="290">Claude API</text>
+<text class="sub t-compute" x="2726" y="308">system</text>
+<text class="sub" x="2726" y="324">Answers customers&#x27; questions</text>
+<text class="sub" x="2726" y="340">about books when it is chosen a…</text>
+<rect class="box compute ext" x="2712" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="422">Ollama</text>
+<text class="sub t-compute" x="2726" y="440">model</text>
+<text class="sub" x="2726" y="456">Makes the vectors for search by</text>
+<text class="sub" x="2726" y="472">meaning and can answer …</text>
+<rect class="box store ext" x="2712" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="554">Neo4j</text>
+<text class="sub t-store" x="2726" y="572">database</text>
+<text class="sub" x="2726" y="588">The book graph, loaded from the</text>
+<text class="sub" x="2726" y="604">mirror and the shop&#x27;s catalog. …</text>
+<rect class="box compute ext" x="2712" y="660" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="686">Mail server</text>
+<text class="sub t-compute" x="2726" y="704">system</text>
+<text class="sub" x="2726" y="720">Sends order and want-list</text>
+<text class="sub" x="2726" y="736">emails.</text>
+<rect class="box store ext" x="2712" y="792" width="208" height="92" rx="6"/>
+<text class="name" x="2726" y="818">Backup bucket</text>
+<text class="sub t-store" x="2726" y="836">storage</text>
+<text class="sub" x="2726" y="852">Google Cloud Storage bucket for</text>
+<text class="sub" x="2726" y="868">copies of the backups. Optional.</text>
+<rect class="box compute ext" x="344" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="290">ocrmd</text>
+<text class="sub t-compute" x="358" y="308">system</text>
+<text class="sub" x="358" y="324">Scans book pages and sends their</text>
+<text class="sub" x="358" y="340">text to the shop.</text>
+<rect class="box people" x="344" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="422">Reviewer</text>
+<text class="sub t-people" x="358" y="440">person</text>
+<text class="sub" x="358" y="456">Looks at the review copy of the</text>
+<text class="sub" x="358" y="472">shop before production is there.</text>
+<rect class="tag" x="1743" y="262" width="219" height="17" rx="3"/>
+<text class="sub" x="1852" y="275" text-anchor="middle">reads and writes the shop&#x27;s recor…</text>
+<rect class="tag" x="1630" y="295" width="101" height="17" rx="3"/>
+<text class="sub" x="1680" y="308" text-anchor="middle">starts after it</text>
+<rect class="tag" x="1780" y="328" width="144" height="17" rx="3"/>
+<text class="sub" x="1852" y="341" text-anchor="middle">queues work, caches +1</text>
+<rect class="tag" x="1839" y="328" width="27" height="17" rx="3"/>
+<text class="sub" x="1852" y="341" text-anchor="middle">SQL</text>
+<rect class="tag" x="1630" y="361" width="101" height="17" rx="3"/>
+<text class="sub" x="1680" y="374" text-anchor="middle">starts after it</text>
+<rect class="tag" x="1795" y="394" width="113" height="17" rx="3"/>
+<text class="sub" x="1852" y="407" text-anchor="middle">queues timed work</text>
+<rect class="tag" x="1964" y="328" width="120" height="17" rx="3"/>
+<text class="sub" x="2024" y="341" text-anchor="middle">updates the schema</text>
+<rect class="tag" x="2008" y="394" width="33" height="17" rx="3"/>
+<text class="sub" x="2024" y="407" text-anchor="middle">RESP</text>
+<rect class="tag" x="1585" y="411" width="219" height="17" rx="3"/>
+<text class="sub" x="1694" y="424" text-anchor="middle">standard-ci.yml, release-please.y…</text>
+<rect class="tag" x="1656" y="477" width="76" height="17" rx="3"/>
+<text class="sub" x="1694" y="490" text-anchor="middle">publish.yml</text>
+<rect class="tag" x="1764" y="394" width="175" height="17" rx="3"/>
+<text class="sub" x="1852" y="407" text-anchor="middle">updates listings and orders</text>
+<rect class="tag" x="1630" y="427" width="101" height="17" rx="3"/>
+<text class="sub" x="1680" y="440" text-anchor="middle">starts after it</text>
+<rect class="tag" x="1770" y="460" width="163" height="17" rx="3"/>
+<text class="sub" x="1852" y="473" text-anchor="middle">takes work from the queue</text>
+<rect class="tag" x="222" y="466" width="107" height="17" rx="3"/>
+<text class="sub" x="276" y="479" text-anchor="middle">browses and buys</text>
+<rect class="tag" x="232" y="532" width="89" height="17" rx="3"/>
+<text class="sub" x="276" y="545" text-anchor="middle">runs the shop</text>
+<rect class="tag" x="918" y="397" width="120" height="17" rx="3"/>
+<text class="sub" x="978" y="410" text-anchor="middle">passes requests on</text>
+<rect class="tag" x="1944" y="265" width="188" height="17" rx="3"/>
+<text class="sub" x="2038" y="278" text-anchor="middle">creates checkouts and refunds</text>
+<rect class="tag" x="1953" y="265" width="169" height="17" rx="3"/>
+<text class="sub" x="2038" y="278" text-anchor="middle">reports payments (webhook)</text>
+<rect class="tag" x="1960" y="331" width="157" height="17" rx="3"/>
+<text class="sub" x="2038" y="344" text-anchor="middle">reports orders (webhook)</text>
+<rect class="tag" x="1929" y="397" width="219" height="17" rx="3"/>
+<text class="sub" x="2038" y="410" text-anchor="middle">reports deleted accounts (webhook)</text>
+<rect class="tag" x="1956" y="463" width="163" height="17" rx="3"/>
+<text class="sub" x="2038" y="476" text-anchor="middle">syncs listings and orders</text>
+<rect class="tag" x="1956" y="529" width="163" height="17" rx="3"/>
+<text class="sub" x="2038" y="542" text-anchor="middle">syncs listings and orders</text>
+<rect class="tag" x="1956" y="595" width="163" height="17" rx="3"/>
+<text class="sub" x="2038" y="608" text-anchor="middle">syncs listings and orders</text>
+<rect class="tag" x="1953" y="661" width="169" height="17" rx="3"/>
+<text class="sub" x="2038" y="674" text-anchor="middle">uploads the inventory file</text>
+<rect class="tag" x="2121" y="595" width="82" height="17" rx="3"/>
+<text class="sub" x="2162" y="608" text-anchor="middle">sends emails</text>
+<rect class="tag" x="2080" y="133" width="163" height="17" rx="3"/>
+<text class="sub" x="2162" y="146" text-anchor="middle">looks up books and covers</text>
+<rect class="tag" x="2115" y="199" width="95" height="17" rx="3"/>
+<text class="sub" x="2162" y="212" text-anchor="middle">looks up books</text>
+<rect class="tag" x="1944" y="397" width="188" height="17" rx="3"/>
+<text class="sub" x="2038" y="410" text-anchor="middle">reads market prices (command)</text>
+<rect class="tag" x="2053" y="265" width="219" height="17" rx="3"/>
+<text class="sub" x="2162" y="278" text-anchor="middle">answers questions about books (op…</text>
+<rect class="tag" x="2053" y="331" width="219" height="17" rx="3"/>
+<text class="sub" x="2162" y="344" text-anchor="middle">makes vectors and answers (option…</text>
+<rect class="tag" x="1617" y="361" width="126" height="17" rx="3"/>
+<text class="sub" x="1680" y="374" text-anchor="middle">looks up books off…</text>
+<rect class="tag" x="1633" y="229" width="95" height="17" rx="3"/>
+<text class="sub" x="1680" y="242" text-anchor="middle">stores uploads</text>
+<rect class="tag" x="915" y="265" width="126" height="17" rx="3"/>
+<text class="sub" x="978" y="278" text-anchor="middle">sends scanned pages</text>
+<rect class="tag" x="1617" y="559" width="126" height="17" rx="3"/>
+<text class="sub" x="1680" y="572" text-anchor="middle">looks up works and…</text>
+<rect class="tag" x="2096" y="595" width="132" height="17" rx="3"/>
+<text class="sub" x="2162" y="608" text-anchor="middle">walks the book graph</text>
+<rect class="tag" x="1774" y="460" width="157" height="17" rx="3"/>
+<text class="sub" x="1852" y="473" text-anchor="middle">reads the shop&#x27;s catalog</text>
+<rect class="tag" x="1792" y="196" width="120" height="17" rx="3"/>
+<text class="sub" x="1852" y="209" text-anchor="middle">dumps the database</text>
+<rect class="tag" x="1623" y="163" width="113" height="17" rx="3"/>
+<text class="sub" x="1680" y="176" text-anchor="middle">packs the uploads</text>
+<rect class="tag" x="2071" y="463" width="182" height="17" rx="3"/>
+<text class="sub" x="2162" y="476" text-anchor="middle">copies the backup (optional)</text>
+<rect class="tag" x="743" y="397" width="126" height="17" rx="3"/>
+<text class="sub" x="806" y="410" text-anchor="middle">looks the shop over</text>
+<rect class="tag" x="929" y="361" width="126" height="17" rx="3"/>
+<text class="sub" x="992" y="374" text-anchor="middle">runs the review co…</text>
+</svg>

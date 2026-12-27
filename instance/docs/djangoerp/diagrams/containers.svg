@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="552" viewBox="-32 -64 1360 552" role="img" aria-label="djangoerp: Containers">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1360" height="552"/>
+<text class="name" x="0" y="-30">djangoerp: Containers</text>
+<rect class="grp" x="344" y="0" width="608" height="456" rx="6"/>
+<text class="name" x="358" y="26">djangoerp</text>
+<path class="line" d="M580 90C648 90 648 90 716 90" marker-end="url(#tip)"/>
+<path class="line" d="M580 90C648 90 648 222 716 222" marker-end="url(#tip)"/>
+<path class="line" d="M580 382C834 382 834 162 1088 162" marker-end="url(#tip)"/>
+<path class="line" d="M580 222C648 222 648 90 716 90" marker-end="url(#tip)"/>
+<path class="line" d="M580 222C648 222 648 222 716 222" marker-end="url(#tip)"/>
+<path class="line" d="M208 96C290 96 290 90 372 90" marker-end="url(#tip)"/>
+<path class="line" d="M208 228C290 228 290 90 372 90" marker-end="url(#tip)"/>
+<path class="line" d="M208 360C290 360 290 90 372 90" marker-end="url(#tip)"/>
+<path class="line" d="M580 222C834 222 834 294 1088 294" marker-end="url(#tip)"/>
+<path class="line" d="M580 90C834 90 834 294 1088 294" marker-end="url(#tip)"/>
+<rect class="box compute" x="372" y="336" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="362">CI</text>
+<text class="sub t-compute" x="386" y="380">GitHub Actions</text>
+<text class="sub" x="386" y="396">Automation on GitHub, started by</text>
+<text class="sub" x="386" y="412">push, pull request, workflow …</text>
+<rect class="box store" x="716" y="44" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="70">db</text>
+<text class="sub t-store" x="730" y="88">PostgreSQL</text>
+<text class="sub" x="730" y="104">Holds the company&#x27;s books:</text>
+<text class="sub" x="730" y="120">ledger, invoices, partners, …</text>
+<rect class="box store" x="716" y="176" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="202">redis</text>
+<text class="sub t-store" x="730" y="220">Redis</text>
+<text class="sub" x="730" y="236">Celery&#x27;s broker and result</text>
+<text class="sub" x="730" y="252">store.</text>
+<rect class="box edge" x="372" y="44" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="70">web</text>
+<text class="sub t-edge" x="386" y="88">Python, Django</text>
+<text class="sub" x="386" y="104">Serves the ERP: the REST API for</text>
+<text class="sub" x="386" y="120">every module, the workspace at …</text>
+<rect class="box compute" x="372" y="176" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="202">worker</text>
+<text class="sub t-compute" x="386" y="220">worker</text>
+<text class="sub" x="386" y="236">Runs reports, MRP and simulation</text>
+<text class="sub" x="386" y="252">experiments with Celery. …</text>
+<rect class="box compute ext" x="1088" y="116" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="142">bamr87/bamr87</text>
+<text class="sub t-compute" x="1102" y="160">system</text>
+<text class="sub" x="1102" y="176">The fleet&#x27;s hub. Its shared</text>
+<text class="sub" x="1102" y="192">workflows run in this …</text>
+<rect class="box people" x="0" y="50" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="76">Accountant</text>
+<text class="sub t-people" x="14" y="94">person</text>
+<text class="sub" x="14" y="110">Posts entries and invoices, runs</text>
+<text class="sub" x="14" y="126">orders, stock and planning, and…</text>
+<rect class="box people" x="0" y="182" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="208">Auditor</text>
+<text class="sub t-people" x="14" y="226">person</text>
+<text class="sub" x="14" y="242">Reads journal lines, invoices</text>
+<text class="sub" x="14" y="258">and payments. Cannot change …</text>
+<rect class="box people" x="0" y="314" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="340">Administrator</text>
+<text class="sub t-people" x="14" y="358">person</text>
+<text class="sub" x="14" y="374">Manages users and roles and</text>
+<text class="sub" x="14" y="390">reads the audit log. Can also d…</text>
+<rect class="box compute ext" x="1088" y="248" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="274">Claude API</text>
+<text class="sub t-compute" x="1102" y="292">system</text>
+<text class="sub" x="1102" y="308">Makes the agents&#x27; decisions in</text>
+<text class="sub" x="1102" y="324">the simulation when a scenario …</text>
+<rect class="tag" x="585" y="81" width="126" height="17" rx="3"/>
+<text class="sub" x="648" y="94" text-anchor="middle">reads and posts th…</text>
+<rect class="tag" x="607" y="147" width="82" height="17" rx="3"/>
+<text class="sub" x="648" y="160" text-anchor="middle">queues tasks</text>
+<rect class="tag" x="725" y="263" width="219" height="17" rx="3"/>
+<text class="sub" x="834" y="276" text-anchor="middle">standard-ci.yml, fleet-conformanc…</text>
+<rect class="tag" x="585" y="147" width="126" height="17" rx="3"/>
+<text class="sub" x="648" y="160" text-anchor="middle">reads the books, w…</text>
+<rect class="tag" x="585" y="213" width="126" height="17" rx="3"/>
+<text class="sub" x="648" y="226" text-anchor="middle">takes tasks from t…</text>
+<rect class="tag" x="215" y="84" width="151" height="17" rx="3"/>
+<text class="sub" x="290" y="97" text-anchor="middle">keeps the books and ru…</text>
+<rect class="tag" x="215" y="150" width="151" height="17" rx="3"/>
+<text class="sub" x="290" y="163" text-anchor="middle">reviews posted documen…</text>
+<rect class="tag" x="215" y="216" width="151" height="17" rx="3"/>
+<text class="sub" x="290" y="229" text-anchor="middle">manages users and roles</text>
+<rect class="tag" x="725" y="249" width="219" height="17" rx="3"/>
+<text class="sub" x="834" y="262" text-anchor="middle">asks for simulated decisions (opt…</text>
+<rect class="tag" x="725" y="183" width="219" height="17" rx="3"/>
+<text class="sub" x="834" y="196" text-anchor="middle">asks for simulated decisions (opt…</text>
+</svg>

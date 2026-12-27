@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1016" height="1376" viewBox="-32 -64 1016 1376" role="img" aria-label="bash-365.com: jekyll components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1016" height="1376"/>
+<text class="name" x="0" y="-30">bash-365.com: jekyll components</text>
+<rect class="grp" x="68" y="228" width="816" height="824" rx="6"/>
+<text class="name" x="82" y="254">bash-365.com</text>
+<rect class="grp" x="96" y="500" width="760" height="296" rx="6"/>
+<text class="name" x="110" y="526">jekyll</text>
+<path class="line" d="M476 796C476 992 104 992 104 1188" marker-end="url(#tip)"/>
+<path class="line" d="M476 92C476 296 476 296 476 500" marker-end="url(#tip)"/>
+<path class="line" d="M476 796C476 864 476 864 476 932" marker-end="url(#tip)"/>
+<path class="line" d="M476 796C476 992 352 992 352 1188" marker-end="url(#tip)"/>
+<path class="line" d="M476 796C476 992 600 992 600 1188" marker-end="url(#tip)"/>
+<path class="line" d="M476 796C476 992 848 992 848 1188" marker-end="url(#tip)"/>
+<path class="line" d="M600 364C600 432 476 432 476 500" marker-end="url(#tip)"/>
+<path class="line" d="M352 364C352 432 476 432 476 500" marker-end="url(#tip)"/>
+<rect class="box compute" x="372" y="932" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="958">bash-365-api</text>
+<text class="sub t-compute" x="386" y="976">JavaScript, Azure Functions</text>
+<text class="sub" x="386" y="992">Functions beside the site: they</text>
+<text class="sub" x="386" y="1008">pass chat to Claude and file a …</text>
+<rect class="box compute" x="248" y="272" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="298">CI</text>
+<text class="sub t-compute" x="262" y="316">GitHub Actions</text>
+<text class="sub" x="262" y="332">GitHub Actions: checks, both</text>
+<text class="sub" x="262" y="348">deploys, and the lanes that …</text>
+<rect class="box compute" x="124" y="544" width="208" height="92" rx="6"/>
+<text class="name" x="138" y="570">case-studies</text>
+<text class="sub t-compute" x="138" y="588">Jekyll collection</text>
+<rect class="box compute" x="372" y="544" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="570">posts</text>
+<text class="sub t-compute" x="386" y="588">Jekyll collection</text>
+<rect class="box compute" x="620" y="544" width="208" height="92" rx="6"/>
+<text class="name" x="634" y="570">services</text>
+<text class="sub t-compute" x="634" y="588">Jekyll collection</text>
+<rect class="box compute" x="124" y="676" width="208" height="92" rx="6"/>
+<text class="name" x="138" y="702">toolkit</text>
+<text class="sub t-compute" x="138" y="720">Jekyll collection</text>
+<rect class="box edge" x="496" y="272" width="208" height="92" rx="6"/>
+<text class="name" x="510" y="298">bash-brain</text>
+<text class="sub t-edge" x="510" y="316">Python</text>
+<text class="sub" x="510" y="332">The organization&#x27;s knowledge and</text>
+<text class="sub" x="510" y="348">rules as a searchable vault, fo…</text>
+<rect class="box compute ext" x="0" y="1188" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="1214">bamr87/zer0-mistakes</text>
+<text class="sub t-compute" x="14" y="1232">system</text>
+<text class="sub" x="14" y="1248">The Jekyll theme the site is</text>
+<text class="sub" x="14" y="1264">rendered with.</text>
+<rect class="box people" x="372" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="386" y="26">Visitor</text>
+<text class="sub t-people" x="386" y="44">person</text>
+<text class="sub" x="386" y="60">A small business that looks for</text>
+<text class="sub" x="386" y="76">IT help.</text>
+<rect class="box compute ext" x="248" y="1188" width="208" height="92" rx="6"/>
+<text class="name" x="262" y="1214">Azure Static Web Apps</text>
+<text class="sub t-compute" x="262" y="1232">system</text>
+<text class="sub" x="262" y="1248">Serves the site and runs its</text>
+<text class="sub" x="262" y="1264">functions on the same host.</text>
+<rect class="box compute ext" x="496" y="1188" width="208" height="92" rx="6"/>
+<text class="name" x="510" y="1214">GitHub Pages</text>
+<text class="sub t-compute" x="510" y="1232">system</text>
+<text class="sub" x="510" y="1248">Second copy of the site, kept</text>
+<text class="sub" x="510" y="1264">for a DNS rollback.</text>
+<rect class="box compute ext" x="744" y="1188" width="208" height="92" rx="6"/>
+<text class="name" x="758" y="1214">PostHog Cloud</text>
+<text class="sub t-compute" x="758" y="1232">system</text>
+<text class="sub" x="758" y="1248">Usage analytics for the site.</text>
+<rect class="tag" x="270" y="983" width="39" height="17" rx="3"/>
+<text class="sub" x="290" y="996" text-anchor="middle">theme</text>
+<rect class="tag" x="410" y="287" width="132" height="17" rx="3"/>
+<text class="sub" x="476" y="300" text-anchor="middle">reads, asks the chat</text>
+<rect class="tag" x="367" y="855" width="219" height="17" rx="3"/>
+<text class="sub" x="476" y="868" text-anchor="middle">sends chat and reports, in the Az…</text>
+<rect class="tag" x="373" y="983" width="82" height="17" rx="3"/>
+<text class="sub" x="414" y="996" text-anchor="middle">is served by</text>
+<rect class="tag" x="484" y="983" width="107" height="17" rx="3"/>
+<text class="sub" x="538" y="996" text-anchor="middle">is also built by</text>
+<rect class="tag" x="553" y="983" width="219" height="17" rx="3"/>
+<text class="sub" x="662" y="996" text-anchor="middle">sends page events from the browser</text>
+<rect class="tag" x="432" y="423" width="213" height="17" rx="3"/>
+<text class="sub" x="538" y="436" text-anchor="middle">reads the repository&#x27;s rules and…</text>
+<rect class="tag" x="364" y="423" width="101" height="17" rx="3"/>
+<text class="sub" x="414" y="436" text-anchor="middle">builds the site</text>
+</svg>

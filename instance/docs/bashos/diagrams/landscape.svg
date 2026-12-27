@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="584" viewBox="-32 -64 960 584" role="img" aria-label="bashos: Landscape">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="960" height="584"/>
+<text class="name" x="0" y="-30">bashos: Landscape</text>
+<path class="line" d="M552 244C620 244 620 46 688 46" marker-end="url(#tip)"/>
+<path class="line" d="M208 112C276 112 276 244 344 244" marker-end="url(#tip)"/>
+<path class="line" d="M552 244C620 244 620 178 688 178" marker-end="url(#tip)"/>
+<path class="line" d="M552 244C620 244 620 310 688 310" marker-end="url(#tip)"/>
+<path class="line" d="M552 244C620 244 620 442 688 442" marker-end="url(#tip)"/>
+<path class="line" d="M208 376C276 376 276 244 344 244" marker-end="url(#tip)"/>
+<path class="line" d="M208 244C276 244 276 244 344 244" marker-end="url(#tip)"/>
+<rect class="box compute" x="344" y="198" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="224">bashos</text>
+<text class="sub t-compute" x="358" y="242">system</text>
+<text class="sub" x="358" y="258">Terminal-first AI runtime that</text>
+<text class="sub" x="358" y="274">routes Claude slash commands …</text>
+<rect class="box compute ext" x="688" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="26">bamr87/bamr87</text>
+<text class="sub t-compute" x="702" y="44">system</text>
+<text class="sub" x="702" y="60">The fleet hub. Its reusable</text>
+<text class="sub" x="702" y="76">workflows run this repository&#x27;s…</text>
+<rect class="box people" x="0" y="66" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="92">Operator</text>
+<text class="sub t-people" x="14" y="110">person</text>
+<text class="sub" x="14" y="126">Types commands in the terminal,</text>
+<text class="sub" x="14" y="142">the desktop or the local page, …</text>
+<rect class="box compute ext" x="688" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="158">Claude</text>
+<text class="sub t-compute" x="702" y="176">system</text>
+<text class="sub" x="702" y="192">The model behind the engine,</text>
+<text class="sub" x="702" y="208">reached with the user&#x27;s Claude …</text>
+<rect class="box compute ext" x="688" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="290">Ollama on the host</text>
+<text class="sub t-compute" x="702" y="308">system</text>
+<text class="sub" x="702" y="324">A local model that repeats a</text>
+<text class="sub" x="702" y="340">failed call once. It is used …</text>
+<rect class="box compute ext" x="688" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="422">Development machine</text>
+<text class="sub t-compute" x="702" y="440">system</text>
+<text class="sub" x="702" y="456">A machine that `bashos remote`</text>
+<text class="sub" x="702" y="472">looks at through fixed, read- …</text>
+<rect class="box people" x="0" y="198" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="224">Learner</text>
+<text class="sub t-people" x="14" y="242">person</text>
+<text class="sub" x="14" y="258">Prepares for the LPIC-1</text>
+<text class="sub" x="14" y="274">certification on their own …</text>
+<rect class="box people" x="0" y="330" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="356">Reader</text>
+<text class="sub t-people" x="14" y="374">person</text>
+<text class="sub" x="14" y="390">Wants to know what bashOS is, or</text>
+<text class="sub" x="14" y="406">how to use it.</text>
+<rect class="tag" x="557" y="136" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="149" text-anchor="middle">standard-ci.yml, f…</text>
+<rect class="tag" x="213" y="169" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="182" text-anchor="middle">runs commands, bui…</text>
+<rect class="tag" x="557" y="202" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="215" text-anchor="middle">asks the model, as…</text>
+<rect class="tag" x="557" y="268" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="281" text-anchor="middle">repeats a failed c…</text>
+<rect class="tag" x="557" y="334" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="347" text-anchor="middle">runs read-only che…</text>
+<rect class="tag" x="213" y="301" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="314" text-anchor="middle">reads the documents</text>
+<rect class="tag" x="213" y="235" width="126" height="17" rx="3"/>
+<text class="sub" x="276" y="248" text-anchor="middle">starts a lab and h…</text>
+</svg>

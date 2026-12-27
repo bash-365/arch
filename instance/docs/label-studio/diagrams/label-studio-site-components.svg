@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="788" viewBox="-32 -64 632 788" role="img" aria-label="label-studio: label-studio-site components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="632" height="788"/>
+<text class="name" x="0" y="-30">label-studio: label-studio-site components</text>
+<rect class="grp" x="0" y="228" width="568" height="464" rx="6"/>
+<text class="name" x="14" y="254">label-studio</text>
+<rect class="grp" x="28" y="272" width="512" height="164" rx="6"/>
+<text class="name" x="42" y="298">label-studio-site</text>
+<path class="line" d="M284 92C284 182 284 182 284 272" marker-end="url(#tip)"/>
+<path class="line" d="M284 436C284 504 284 504 284 572" marker-end="url(#tip)"/>
+<rect class="box edge" x="180" y="572" width="208" height="92" rx="6"/>
+<text class="name" x="194" y="598">label-studio</text>
+<text class="sub t-edge" x="194" y="616">TypeScript, VS Code extension</text>
+<text class="sub" x="194" y="632">Read, create, analyze, import,</text>
+<text class="sub" x="194" y="648">merge and deploy thermal labels…</text>
+<rect class="box compute" x="56" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="342">content.config</text>
+<text class="sub t-compute" x="70" y="360">TypeScript</text>
+<rect class="box compute" x="304" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="342">scripts</text>
+<text class="sub t-compute" x="318" y="360">TypeScript</text>
+<rect class="box people" x="180" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="194" y="26">Label author</text>
+<text class="sub t-people" x="194" y="44">person</text>
+<text class="sub" x="194" y="60">Writes, previews and prints</text>
+<text class="sub" x="194" y="76">labels in VS Code, for a …</text>
+<rect class="tag" x="181" y="173" width="206" height="17" rx="3"/>
+<text class="sub" x="284" y="186" text-anchor="middle">reads the guides, tries the demo</text>
+<rect class="tag" x="175" y="495" width="219" height="17" rx="3"/>
+<text class="sub" x="284" y="508" text-anchor="middle">runs its parser and renderer in t…</text>
+</svg>
