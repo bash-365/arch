@@ -23,6 +23,14 @@ def test_cycle_is_found_once():
     m = make(ids, [{"from": a, "to": b, "kind": "calls"} for a, b in ("ab", "bc", "ca", "cd")])
     found = [f for f in checks.run(m) if f.rule == "dependency-cycle"]
     assert [f.elements for f in found] == [["a", "b", "c"]]
+    assert found[0].message == "a → b → c → a is a loop"
+
+
+def test_a_cycle_names_a_loop_that_is_there():
+    ids = [{"id": x} for x in "abcde"]
+    links = [{"from": a, "to": b, "kind": "depends"} for a, b in ("ac", "cb", "bd", "de", "ea", "ed")]
+    (found,) = [f for f in checks.run(make(ids, links)) if f.rule == "dependency-cycle"]
+    assert found.message == "5 parts depend on each other. The shortest loop is d → e → d"
 
 
 def test_shared_database_and_accepting_it():
@@ -78,3 +86,12 @@ def test_threats_say_unknown_when_the_model_does():
     )
     state = {t.category: t.status for t in checks.threats(m)}
     assert state == {"spoofing": "open", "tampering": "mitigated", "disclosure": "mitigated", "denial": "unknown"}
+
+
+def test_a_loop_between_modules_is_less_than_one_between_programs():
+    both = [{"from": a, "to": b, "kind": "depends"} for a, b in ("ab", "ba")]
+    modules = [{"id": i, "kind": "component", "type": "module", "parent": "app"} for i in "ab"]
+    programs = [{"id": i, "type": "service"} for i in "ab"]
+    for elements, severity in (([{"id": "app", "type": "service"}, *modules], "warning"), (programs, "error")):
+        found = [f for f in checks.run(make(elements, both)) if f.rule == "dependency-cycle"]
+        assert [f.severity for f in found] == [severity]

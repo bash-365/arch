@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="948" viewBox="-32 -64 2048 948" role="img" aria-label="posthog-xe: Containers">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="2048" height="948"/>
+<text class="name" x="0" y="-30">posthog-xe: Containers</text>
+<rect class="grp" x="688" y="0" width="952" height="852" rx="6"/>
+<text class="name" x="702" y="26">posthog-xe</text>
+<path class="line" d="M924 778C1350 778 1350 294 1776 294" marker-end="url(#tip)"/>
+<path class="line" d="M208 426C276 426 276 492 344 492" marker-end="url(#tip)"/>
+<path class="line" d="M552 492C634 492 634 288 716 288" marker-end="url(#tip)"/>
+<path class="line" d="M552 360C634 360 634 288 716 288" marker-end="url(#tip)"/>
+<path class="line" d="M552 360C634 360 634 420 716 420" marker-end="url(#tip)"/>
+<path class="line" d="M924 288C992 288 992 288 1060 288" marker-end="url(#tip)"/>
+<path class="line" d="M924 288C1350 288 1350 558 1776 558" marker-end="url(#tip)"/>
+<path class="line async" d="M1268 288C1336 288 1336 90 1404 90" marker-end="url(#tip)"/>
+<path class="line" d="M1268 288C1336 288 1336 486 1404 486" marker-end="url(#tip)"/>
+<path class="line" d="M1268 288C1336 288 1336 618 1404 618" marker-end="url(#tip)"/>
+<path class="line" d="M1268 288C1336 288 1336 222 1404 222" marker-end="url(#tip)"/>
+<path class="line" d="M1268 288C1336 288 1336 354 1404 354" marker-end="url(#tip)"/>
+<path class="line" d="M924 420C1350 420 1350 426 1776 426" marker-end="url(#tip)"/>
+<path class="line" d="M924 420C1164 420 1164 618 1404 618" marker-end="url(#tip)"/>
+<path class="line" d="M924 420C1164 420 1164 486 1404 486" marker-end="url(#tip)"/>
+<path class="line" d="M924 420C992 420 992 420 1060 420" marker-end="url(#tip)"/>
+<rect class="box compute" x="716" y="732" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="758">CI</text>
+<text class="sub t-compute" x="730" y="776">GitHub Actions</text>
+<text class="sub" x="730" y="792">Automation on GitHub, started by</text>
+<text class="sub" x="730" y="808">push, pull request, workflow …</text>
+<rect class="box edge" x="716" y="374" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="400">Stack scripts</text>
+<text class="sub t-edge" x="730" y="418">Bash</text>
+<text class="sub" x="730" y="434">Fetches the pinned PostHog</text>
+<text class="sub" x="730" y="450">release, writes its settings, …</text>
+<rect class="box edge" x="716" y="242" width="208" height="92" rx="6"/>
+<text class="name" x="730" y="268">Proxy</text>
+<text class="sub t-edge" x="730" y="286">Caddy</text>
+<text class="sub" x="730" y="302">The one door to the stack:</text>
+<text class="sub" x="730" y="318">serves the PostHog page and …</text>
+<rect class="box compute" x="1060" y="242" width="208" height="92" rx="6"/>
+<text class="name" x="1074" y="268">PostHog</text>
+<text class="sub t-compute" x="1074" y="286">Python, Django, Rust</text>
+<text class="sub" x="1074" y="302">The analytics product, about 54</text>
+<text class="sub" x="1074" y="318">containers in all: event …</text>
+<rect class="box message" x="1404" y="44" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="70">Event queue</text>
+<text class="sub t-message" x="1418" y="88">Redpanda</text>
+<text class="sub" x="1418" y="104">Holds events between capture and</text>
+<text class="sub" x="1418" y="120">processing.</text>
+<rect class="box store" x="1404" y="440" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="466">ClickHouse</text>
+<text class="sub t-store" x="1418" y="484">ClickHouse</text>
+<text class="sub" x="1418" y="500">Stores events and what is</text>
+<text class="sub" x="1418" y="516">computed from them. It grows …</text>
+<rect class="box store" x="1404" y="572" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="598">Postgres</text>
+<text class="sub t-store" x="1418" y="616">PostgreSQL</text>
+<text class="sub" x="1418" y="632">Stores PostHog&#x27;s accounts,</text>
+<text class="sub" x="1418" y="648">project and settings. It is the…</text>
+<rect class="box store" x="1404" y="176" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="202">Redis</text>
+<text class="sub t-store" x="1418" y="220">Redis</text>
+<text class="sub" x="1418" y="236">Cache and short-lived state of</text>
+<text class="sub" x="1418" y="252">the stack.</text>
+<rect class="box store" x="1404" y="308" width="208" height="92" rx="6"/>
+<text class="name" x="1418" y="334">Object storage</text>
+<text class="sub t-store" x="1418" y="352">SeaweedFS</text>
+<text class="sub" x="1418" y="368">Stores session recordings and</text>
+<text class="sub" x="1418" y="384">uploads.</text>
+<rect class="box store" x="1060" y="374" width="208" height="92" rx="6"/>
+<text class="name" x="1074" y="400">Backups</text>
+<text class="sub t-store" x="1074" y="418">Files</text>
+<text class="sub" x="1074" y="434">Checksummed dumps of Postgres</text>
+<text class="sub" x="1074" y="450">and archives of ClickHouse. The…</text>
+<rect class="box compute ext" x="1776" y="248" width="208" height="92" rx="6"/>
+<text class="name" x="1790" y="274">bamr87/bamr87</text>
+<text class="sub t-compute" x="1790" y="292">system</text>
+<text class="sub" x="1790" y="308">The fleet&#x27;s hub. This repository</text>
+<text class="sub" x="1790" y="324">calls its shared workflows.</text>
+<rect class="box people" x="344" y="314" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="340">Owner</text>
+<text class="sub t-people" x="358" y="358">person</text>
+<text class="sub" x="358" y="374">Approves the deployment, runs it</text>
+<text class="sub" x="358" y="390">and reads the analytics.</text>
+<rect class="box people" x="0" y="380" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="406">Site visitor</text>
+<text class="sub t-people" x="14" y="424">person</text>
+<text class="sub" x="14" y="440">Someone who opens a public site</text>
+<text class="sub" x="14" y="456">of the fleet that has opted in.</text>
+<rect class="box compute ext" x="344" y="446" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="472">Public web surfaces</text>
+<text class="sub t-compute" x="358" y="490">system</text>
+<text class="sub" x="358" y="506">Public sites and browser apps of</text>
+<text class="sub" x="358" y="522">the fleet that send analytics …</text>
+<rect class="box compute ext" x="1776" y="380" width="208" height="92" rx="6"/>
+<text class="name" x="1790" y="406">PostHog upstream</text>
+<text class="sub t-compute" x="1790" y="424">system</text>
+<text class="sub" x="1790" y="440">The PostHog repository.</text>
+<text class="sub" x="1790" y="456">scripts/fetch-upstream.sh check…</text>
+<rect class="box compute ext" x="1776" y="512" width="208" height="92" rx="6"/>
+<text class="name" x="1790" y="538">Let&#x27;s Encrypt</text>
+<text class="sub t-compute" x="1790" y="556">system</text>
+<text class="sub" x="1790" y="572">Issues the certificate for the</text>
+<text class="sub" x="1790" y="588">domain the stack is served on.</text>
+<rect class="tag" x="1290" y="527" width="120" height="17" rx="3"/>
+<text class="sub" x="1350" y="540" text-anchor="middle">release-please.yml</text>
+<rect class="tag" x="256" y="450" width="39" height="17" rx="3"/>
+<text class="sub" x="276" y="463" text-anchor="middle">opens</text>
+<rect class="tag" x="562" y="381" width="144" height="17" rx="3"/>
+<text class="sub" x="634" y="394" text-anchor="middle">page views, replays +1</text>
+<rect class="tag" x="584" y="315" width="101" height="17" rx="3"/>
+<text class="sub" x="634" y="328" text-anchor="middle">reads analytics</text>
+<rect class="tag" x="587" y="381" width="95" height="17" rx="3"/>
+<text class="sub" x="634" y="394" text-anchor="middle">runs the stack</text>
+<rect class="tag" x="932" y="279" width="120" height="17" rx="3"/>
+<text class="sub" x="992" y="292" text-anchor="middle">passes requests on</text>
+<rect class="tag" x="1290" y="414" width="120" height="17" rx="3"/>
+<text class="sub" x="1350" y="427" text-anchor="middle">gets a certificate</text>
+<rect class="tag" x="1313" y="180" width="45" height="17" rx="3"/>
+<text class="sub" x="1336" y="193" text-anchor="middle">events</text>
+<rect class="tag" x="1273" y="378" width="126" height="17" rx="3"/>
+<text class="sub" x="1336" y="391" text-anchor="middle">stores and queries…</text>
+<rect class="tag" x="1273" y="444" width="126" height="17" rx="3"/>
+<text class="sub" x="1336" y="457" text-anchor="middle">accounts and setti…</text>
+<rect class="tag" x="1316" y="246" width="39" height="17" rx="3"/>
+<text class="sub" x="1336" y="259" text-anchor="middle">cache</text>
+<rect class="tag" x="1301" y="312" width="70" height="17" rx="3"/>
+<text class="sub" x="1336" y="325" text-anchor="middle">recordings</text>
+<rect class="tag" x="1268" y="414" width="163" height="17" rx="3"/>
+<text class="sub" x="1350" y="427" text-anchor="middle">fetches the pinned commit</text>
+<rect class="tag" x="1110" y="510" width="107" height="17" rx="3"/>
+<text class="sub" x="1164" y="523" text-anchor="middle">dumps for backup</text>
+<rect class="tag" x="1101" y="444" width="126" height="17" rx="3"/>
+<text class="sub" x="1164" y="457" text-anchor="middle">archives the volume</text>
+<rect class="tag" x="966" y="411" width="51" height="17" rx="3"/>
+<text class="sub" x="992" y="424" text-anchor="middle">backups</text>
+</svg>

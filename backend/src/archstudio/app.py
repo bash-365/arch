@@ -11,6 +11,8 @@ import logging
 import re
 import uuid
 import zipfile
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
@@ -18,16 +20,23 @@ from fastapi import FastAPI, Header, Query, Request, Response
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
+from mcp.server.transport_security import TransportSecuritySettings
 from pydantic import BaseModel, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from . import __version__, checks, library
+from . import __version__, checks, library, mcp_server
+from .brief import Brief
+from .changes import Changes, changes
 from .config import NoFolder, Settings, settings
-from .drift import Drift, drift
+from .drift import Difference, Drift, adopt, drift
+from .edit import Edit, EditError, apply
 from .extract import EXTRACTORS, Extraction, Extractor, SourceTree, extract
 from .generate import GENERATORS, CannotGenerate, File, Generator, generate
+from .landscape import Design, populate
 from .model import Model, ModelError, View, json_schema
+from .publish import Answer, Subject, brief_of, look_up, subject_of
+from .repository import read_repository
 from .store import Conflict, NotFound, Workspace, dumps, loads, parse, revision
 from .views import Picture, default_views, picture
 
@@ -64,7 +73,13 @@ class Summary(BaseModel):
     description: str = ""
     elements: int = 0
     relations: int = 0
+    entities: int = 0
+    operations: int = 0
+    flows: int = 0
+    qualities: int = 0
+    constraints: int = 0
     decisions: int = 0
+    proposed: int = Field(0, description="Decisions that wait for an answer.")
     findings: dict[str, int] = Field(default_factory=dict)
     error: str | None = Field(None, description="Why the file cannot be read as a model.")
 
@@ -105,10 +120,20 @@ class Checked(BaseModel):
     threats: list[checks.Threat]
 
 
-class Generate(BaseModel):
+class Change(BaseModel):
     model: Model
-    generator: str
-    options: dict[str, str] = Field(default_factory=dict)
+    edits: list[Edit]
+
+
+class Adopt(BaseModel):
+    model: Model
+    found: Model = Field(description="What the code says, as the comparison returned it.")
+    differences: list[Difference]
+
+
+class Revision(BaseModel):
+    id: str
+    revision: str
 
 
 class Files(BaseModel):
@@ -126,6 +151,47 @@ class Source(BaseModel):
 
 class Compare(Source):
     model: Model
+
+
+class Generate(BaseModel):
+    model: Model
+    generator: str
+    options: dict[str, str] = Field(default_factory=dict)
+    code: Source | None = Field(None, description="The repository, for a generator that reads its documents too.")
+
+
+class About(BaseModel):
+    """A repository: its design, its code, or both. Without a design, it is read from the code."""
+
+    id: str = Field("", description="A saved model. Its landscape, if it has one, says what is around it.")
+    model: Model | None = Field(None, description="A model that is not saved, or has unsaved changes.")
+    code: Source | None = None
+
+
+class Question(About):
+    query: str = Field(min_length=1, max_length=400, description="Words, or the id of one thing.")
+
+
+class Answers(BaseModel):
+    items: list[Answer]
+
+
+class Versions(BaseModel):
+    before: Model
+    after: Model
+
+
+class Populate(BaseModel):
+    """Compare the designs inside a landscape with their code, make the missing ones, or take the code's side."""
+
+    path: str = Field(description="The folder with the registry and the systems' code, under a source root.")
+    systems: list[str] = Field(default_factory=list, description="Only these. All of them when empty.")
+    take: bool = Field(False, description="Write the code's side of every difference into the designs.")
+    dry_run: bool = Field(False, description="Say what would happen, and save nothing.")
+
+
+class Designs(BaseModel):
+    items: list[Design]
 
 
 class Folders(BaseModel):
@@ -155,7 +221,15 @@ def create_app(config: Settings | None = None) -> FastAPI:
     config = config or settings()
     space = Workspace(config.models_dir)
     shelf = library.pages(config.library_dir)
+    agents = mcp_server.build(lambda: config)
+
+    @asynccontextmanager
+    async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+        async with agents.session_manager.run():
+            yield
+
     app = FastAPI(
+        lifespan=lifespan,
         title="arch studio",
         version=__version__,
         description="Architecture as code: one model, extracted from code, checked, drawn and generated.",
@@ -225,6 +299,10 @@ def create_app(config: Settings | None = None) -> FastAPI:
     async def conflict(request: Request, e: Conflict) -> Response:
         return _envelope(request, 409, "model.conflict", str(e))
 
+    @app.exception_handler(EditError)
+    async def cannot_edit(request: Request, e: EditError) -> Response:
+        return _envelope(request, 422, "edit.not_possible", str(e))
+
     @app.exception_handler(CannotGenerate)
     async def cannot(request: Request, e: CannotGenerate) -> Response:
         return _envelope(request, 422, "generate.not_possible", str(e))
@@ -270,10 +348,6 @@ def create_app(config: Settings | None = None) -> FastAPI:
             if isinstance(m, ModelError):
                 rows.append(Summary(id=id, name=id, error=str(m)))
                 continue
-            counts: dict[str, int] = {}
-            for f in checks.run(m):
-                if f.accepted is None:
-                    counts[f.severity] = counts.get(f.severity, 0) + 1
             rows.append(
                 Summary(
                     id=id,
@@ -281,8 +355,14 @@ def create_app(config: Settings | None = None) -> FastAPI:
                     description=m.description,
                     elements=len(m.elements),
                     relations=len(m.relations),
+                    entities=len(m.entities),
+                    operations=len(m.operations),
+                    flows=len(m.flows),
+                    qualities=len(m.qualities),
+                    constraints=len(m.constraints),
                     decisions=len(m.decisions),
-                    findings=counts,
+                    proposed=len(m.proposals()),
+                    findings=checks.open_counts(m),
                 )
             )
         return Summaries(items=rows, next_cursor=ids[limit - 1] if len(ids) > limit else None)
@@ -309,6 +389,11 @@ def create_app(config: Settings | None = None) -> FastAPI:
         writable()
         space.delete(model_id)
 
+    @app.get("/api/v1/models/{model_id}/revision", tags=["models"])
+    def read_revision(model_id: str) -> Revision:
+        """Enough to notice that somebody else saved."""
+        return Revision(id=model_id, revision=revision(space.text(model_id)))
+
     @app.get("/api/v1/models/{model_id}/text", tags=["models"])
     def read_text(model_id: str) -> StoredText:
         text = space.text(model_id)
@@ -332,6 +417,16 @@ def create_app(config: Settings | None = None) -> FastAPI:
         """A model to YAML. With `like`, the comments and order of that saved model are kept."""
         return Text(text=dumps(_valid(model), space.text(like) if like else None))
 
+    @app.post("/api/v1/edits", tags=["model"])
+    def edit_model(body: Change) -> Model:
+        """The model with these edits applied, every reference still valid."""
+        return apply(_valid(body.model), body.edits)
+
+    @app.post("/api/v1/adoptions", tags=["model"])
+    def adopt_differences(body: Adopt) -> Model:
+        """The model with the code's side of these differences taken over."""
+        return adopt(_valid(body.model), body.found, body.differences)
+
     @app.post("/api/v1/pictures", tags=["model"])
     def draw(body: Draw) -> Picture:
         """Which boxes and lines a view shows, and where they go."""
@@ -346,18 +441,48 @@ def create_app(config: Settings | None = None) -> FastAPI:
         found = checks.run(_valid(model))
         return Checked(findings=found, threats=checks.threats(model))
 
+    def run_generator(body: Generate) -> list[File]:
+        repository = read_repository(tree(body.code), body.code.name) if body.code else None
+        return generate(_valid(body.model), body.generator, body.options, repository)
+
+    @app.post("/api/v1/changes", tags=["model"])
+    def compare_versions(body: Versions) -> Changes:
+        """What changed between two versions of a design, what it breaks, and which change still needs a decision."""
+        return changes(_valid(body.before), _valid(body.after))
+
+    # ---- everything about one repository
+
+    def about(body: About) -> Subject:
+        code = body.code or (Source(path=path) if (path := config.find(body.id)) else None)
+        if not (body.id or body.model or code):
+            raise Fault(422, "about.empty", "Name a saved model, or send a model or code")
+        files = tree(code) if code else None
+        return subject_of(space, files, _valid(body.model) if body.model else None, body.id, code.name if code else "")
+
+    @app.post("/api/v1/briefs", tags=["repository"])
+    def brief_repository(body: About) -> Brief:
+        """What to know before working on a repository: technical, functional, contextual and governance."""
+        s = about(body)
+        return brief_of(s, *space.around(s.design))
+
+    @app.post("/api/v1/lookups", tags=["repository"])
+    def look_up_entries(body: Question) -> Answers:
+        """What a repository has about a question, best first, and what each is tied to."""
+        s = about(body)
+        return Answers(items=look_up(s.model, s.repository, body.query))
+
     @app.post("/api/v1/files", tags=["model"])
     def make_files(body: Generate) -> Files:
         """Run a generator."""
-        return Files(files=generate(_valid(body.model), body.generator, body.options))
+        return Files(files=run_generator(body))
 
     @app.post("/api/v1/archives", tags=["model"], response_class=Response)
     def make_archive(body: Generate) -> Response:
         """Run a generator and return its files as one zip."""
         out = io.BytesIO()
         with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-            for f in generate(_valid(body.model), body.generator, body.options):
-                z.writestr(zipfile.ZipInfo(f.path), f.content, zipfile.ZIP_DEFLATED)
+            for f in run_generator(body):
+                z.writestr(zipfile.ZipInfo(f.path), f.raw(), zipfile.ZIP_DEFLATED)
         name = f'attachment; filename="{body.generator}.zip"'
         return Response(out.getvalue(), media_type="application/zip", headers={"Content-Disposition": name})
 
@@ -375,13 +500,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
     @app.get("/api/v1/folders", tags=["extract"])
     def folders(path: str = "") -> Folders:
         """Folders the server may read code from: the roots, or what is inside one of them."""
-        if not path:
-            return Folders(items=[r.name for r in config.source_roots])
-        base = config.folder(path)
-        found = sorted(
-            p.name for p in base.iterdir() if p.is_dir() and not p.name.startswith(".") and not p.is_symlink()
-        )
-        return Folders(items=[f"{path.strip('/')}/{n}" for n in found if n != "node_modules"])
+        return Folders(items=config.folders(path))
 
     @app.post("/api/v1/extractions", tags=["extract"])
     def extract_model(source: Source) -> Extraction:
@@ -392,6 +511,18 @@ def create_app(config: Settings | None = None) -> FastAPI:
     def compare(body: Compare) -> Drift:
         """What the code has that the model does not, and the other way around."""
         return drift(_valid(body.model), tree(body), body.only)
+
+    @app.post("/api/v1/models/{model_id}/designs", tags=["extract"])
+    def populate_designs(model_id: str, body: Populate) -> Designs:
+        """The design of each system of a landscape, against its code."""
+        if not body.dry_run:
+            writable()
+        root = config.folder(body.path)
+        try:
+            rows = populate(space, model_id, root, systems=body.systems, take=body.take, dry_run=body.dry_run)
+        except ValueError as e:
+            raise Fault(422, "designs.unknown", str(e)) from e
+        return Designs(items=rows)
 
     # ---- what the studio can do, and the library
 
@@ -425,6 +556,16 @@ def create_app(config: Settings | None = None) -> FastAPI:
             if (p.section, p.id) == (section, page_id):
                 return p
         raise Fault(404, "library.not_found", f"The library has no {section} page called '{page_id}'")
+
+    # The agents' door, on the same port. Host names and origins are checked above, for every path alike.
+    agent_app = agents.streamable_http_app(
+        streamable_http_path="/mcp",
+        json_response=True,
+        stateless_http=True,
+        max_request_body_size=config.max_body_mb * 1_000_000,
+        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
+    )
+    app.router.routes.extend(agent_app.routes)
 
     _mount_studio(app, config.static_dir)
     return app

@@ -1,0 +1,34 @@
+schema: arch-model/v1
+name: infra
+description: OpenTofu for BASH Consulting's IaaS platform, which is Azure today.
+owner: BASH Consulting
+elements:
+  - id: infra
+    kind: system
+    type: system
+    name: infra
+    description: OpenTofu for BASH Consulting's IaaS platform, which is Azure today.
+    status: planned
+    url: https://github.com/bash-365/infra
+  - id: operator
+    kind: person
+    type: user
+    name: Operator
+    description: Plans a change, reads the plan and applies it.
+    status: planned
+  - id: azure
+    kind: system
+    type: system
+    name: Microsoft Azure
+    description: The cloud that BASH Consulting's platform runs on today.
+    external: true
+relations:
+  - from: operator
+    to: infra
+    label: plans and applies changes
+    technology: OpenTofu
+  - from: infra
+    to: azure
+    kind: writes
+    label: describes what runs there
+    technology: OpenTofu

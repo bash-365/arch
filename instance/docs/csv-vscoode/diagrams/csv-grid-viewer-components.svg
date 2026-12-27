@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="2060" viewBox="-32 -64 1128 2060" role="img" aria-label="csv-vscoode: csv-grid-viewer components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1128" height="2060"/>
+<text class="name" x="0" y="-30">csv-vscoode: csv-grid-viewer components</text>
+<rect class="grp" x="0" y="228" width="1064" height="1508" rx="6"/>
+<text class="name" x="14" y="254">csv-vscoode</text>
+<rect class="grp" x="28" y="500" width="1008" height="980" rx="6"/>
+<text class="name" x="42" y="526">CSV Grid Editor</text>
+<path class="line" d="M408 864C408 1112 408 1112 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M408 864C408 998 532 998 532 1132" marker-end="url(#tip)"/>
+<path class="line" d="M408 864C408 932 408 932 408 1000" marker-end="url(#tip)"/>
+<path class="line" d="M408 864C408 1112 656 1112 656 1360" marker-end="url(#tip)"/>
+<path class="line" d="M408 864C408 932 656 932 656 1000" marker-end="url(#tip)"/>
+<path class="line" d="M408 864C408 932 904 932 904 1000" marker-end="url(#tip)"/>
+<path class="line" d="M532 1224C532 1292 408 1292 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M532 1224C532 1292 656 1292 656 1360" marker-end="url(#tip)"/>
+<path class="line" d="M408 1092C408 1226 408 1226 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 704 408 704 408 772" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 884 532 884 532 1132" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 818 408 818 408 1000" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 704 160 704 160 772" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 998 656 998 656 1360" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 704 656 704 656 772" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 884 780 884 780 1132" marker-end="url(#tip)"/>
+<path class="line" d="M532 636C532 704 904 704 904 772" marker-end="url(#tip)"/>
+<path class="line" d="M160 1092C160 1226 408 1226 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M160 864C160 1112 408 1112 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M160 864C160 932 160 932 160 1000" marker-end="url(#tip)"/>
+<path class="line" d="M160 864C160 932 656 932 656 1000" marker-end="url(#tip)"/>
+<path class="line" d="M160 864C160 932 904 932 904 1000" marker-end="url(#tip)"/>
+<path class="line" d="M656 1092C656 1226 408 1226 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M656 864C656 1112 408 1112 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M656 864C656 1112 656 1112 656 1360" marker-end="url(#tip)"/>
+<path class="line" d="M656 864C656 998 780 998 780 1132" marker-end="url(#tip)"/>
+<path class="line" d="M780 1224C780 1292 408 1292 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M780 1224C780 1292 656 1292 656 1360" marker-end="url(#tip)"/>
+<path class="line" d="M904 864C904 1112 656 1112 656 1360" marker-end="url(#tip)"/>
+<path class="line" d="M532 92C532 296 532 296 532 500" marker-end="url(#tip)"/>
+<path class="line" d="M532 92C532 612 284 612 284 1132" marker-end="url(#tip)"/>
+<path class="line" d="M408 864C408 998 284 998 284 1132" marker-end="url(#tip)"/>
+<path class="line" d="M284 1224C284 1292 408 1292 408 1360" marker-end="url(#tip)"/>
+<path class="line" d="M532 1224C532 1420 532 1420 532 1616" marker-end="url(#tip)"/>
+<path class="line" d="M160 864C160 1240 532 1240 532 1616" marker-end="url(#tip)"/>
+<path class="line" d="M160 1092C160 1482 532 1482 532 1872" marker-end="url(#tip)"/>
+<path class="line" d="M532 364C532 862 408 862 408 1360" marker-end="url(#tip)"/>
+<rect class="box edge" x="428" y="272" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="298">Documentation site</text>
+<text class="sub t-edge" x="442" y="316">TypeScript, Astro</text>
+<text class="sub" x="442" y="332">Documentation site for the CSV</text>
+<text class="sub" x="442" y="348">Grid Editor VS Code extension, …</text>
+<rect class="box compute" x="304" y="1360" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="1386">core</text>
+<text class="sub t-compute" x="318" y="1404">TypeScript</text>
+<text class="sub" x="318" y="1420">Parsing, edits, filters,</text>
+<text class="sub" x="318" y="1436">pipelines and statistics as pur…</text>
+<rect class="box compute" x="304" y="772" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="798">csvEditorProvider</text>
+<text class="sub t-compute" x="318" y="816">TypeScript</text>
+<text class="sub" x="318" y="832">The custom editor: opens a file</text>
+<text class="sub" x="318" y="848">in the grid, and answers what …</text>
+<rect class="box compute" x="428" y="1132" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="1158">documentModel</text>
+<text class="sub t-compute" x="442" y="1176">TypeScript</text>
+<text class="sub" x="442" y="1192">The text document as a table.</text>
+<text class="sub" x="442" y="1208">Every change to data is an edit…</text>
+<rect class="box compute" x="304" y="1000" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="1026">exportCommands</text>
+<text class="sub t-compute" x="318" y="1044">TypeScript</text>
+<text class="sub" x="318" y="1060">Writes the file or a selection</text>
+<text class="sub" x="318" y="1076">as JSON, Markdown, HTML, SQL or…</text>
+<rect class="box compute" x="428" y="544" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="570">extension</text>
+<text class="sub t-compute" x="442" y="588">TypeScript</text>
+<text class="sub" x="442" y="604">Starts the extension and</text>
+<text class="sub" x="442" y="620">registers its commands.</text>
+<rect class="box compute" x="56" y="1000" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="1026">pipelineEvaluator</text>
+<text class="sub t-compute" x="70" y="1044">TypeScript</text>
+<text class="sub" x="70" y="1060">Runs the steps of a pipeline</text>
+<text class="sub" x="70" y="1076">that evaluate code: expressions…</text>
+<rect class="box compute" x="56" y="772" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="798">pipelines</text>
+<text class="sub t-compute" x="70" y="816">TypeScript</text>
+<text class="sub" x="70" y="832">Finds the pipelines of a</text>
+<text class="sub" x="70" y="848">workspace and runs them on …</text>
+<rect class="box compute" x="552" y="1360" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="1386">settings</text>
+<text class="sub t-compute" x="566" y="1404">TypeScript</text>
+<text class="sub" x="566" y="1420">Reads the settings of the</text>
+<text class="sub" x="566" y="1436">extension.</text>
+<rect class="box compute" x="552" y="1000" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="1026">sqlEngine</text>
+<text class="sub t-compute" x="566" y="1044">TypeScript</text>
+<text class="sub" x="566" y="1060">Puts the whole file into an in-</text>
+<text class="sub" x="566" y="1076">memory SQLite database and runs…</text>
+<rect class="box compute" x="800" y="1000" width="208" height="92" rx="6"/>
+<text class="name" x="814" y="1026">sqlLoader</text>
+<text class="sub t-compute" x="814" y="1044">TypeScript</text>
+<text class="sub" x="814" y="1060">Loads SQLite, compiled to</text>
+<text class="sub" x="814" y="1076">WebAssembly, when the first …</text>
+<rect class="box compute" x="552" y="772" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="798">statusBar</text>
+<text class="sub t-compute" x="566" y="816">TypeScript</text>
+<text class="sub" x="566" y="832">Shows the delimiter, the column</text>
+<text class="sub" x="566" y="848">and the pipelines of the open …</text>
+<rect class="box compute" x="676" y="1132" width="208" height="92" rx="6"/>
+<text class="name" x="690" y="1158">textMode</text>
+<text class="sub t-compute" x="690" y="1176">TypeScript</text>
+<text class="sub" x="690" y="1192">Colours the columns of a CSV</text>
+<text class="sub" x="690" y="1208">file that is open as text, and …</text>
+<rect class="box compute" x="800" y="772" width="208" height="92" rx="6"/>
+<text class="name" x="814" y="798">views</text>
+<text class="sub t-compute" x="814" y="816">TypeScript</text>
+<text class="sub" x="814" y="832">The sidebar: settings, pipelines</text>
+<text class="sub" x="814" y="848">and files.</text>
+<rect class="box compute" x="180" y="1132" width="208" height="92" rx="6"/>
+<text class="name" x="194" y="1158">webview</text>
+<text class="sub t-compute" x="194" y="1176">TypeScript, Tabulator, Chart.js</text>
+<text class="sub" x="194" y="1192">The grid, the find bar, the</text>
+<text class="sub" x="194" y="1208">dialogs and the panels. Runs in…</text>
+<rect class="box store" x="428" y="1616" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="1642">Workspace files</text>
+<text class="sub t-store" x="442" y="1660">storage</text>
+<text class="sub" x="442" y="1676">The CSV and TSV files, and the</text>
+<text class="sub" x="442" y="1692">pipelines beside them …</text>
+<rect class="box people" x="428" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="26">Data worker</text>
+<text class="sub t-people" x="442" y="44">person</text>
+<text class="sub" x="442" y="60">Reads, cleans and queries</text>
+<text class="sub" x="442" y="76">delimited files in VS Code.</text>
+<rect class="box compute ext" x="428" y="1872" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="1898">Shell commands</text>
+<text class="sub t-compute" x="442" y="1916">system</text>
+<text class="sub" x="442" y="1932">Programs that a pipeline names,</text>
+<text class="sub" x="442" y="1948">such as pandas, jq or Miller. …</text>
+<rect class="tag" x="457" y="287" width="151" height="17" rx="3"/>
+<text class="sub" x="532" y="300" text-anchor="middle">edits and queries files</text>
+<rect class="tag" x="351" y="603" width="113" height="17" rx="3"/>
+<text class="sub" x="408" y="616" text-anchor="middle">works in the grid</text>
+<rect class="tag" x="237" y="989" width="219" height="17" rx="3"/>
+<text class="sub" x="346" y="1002" text-anchor="middle">sends the table, and gets edits b…</text>
+<rect class="tag" x="237" y="1283" width="219" height="17" rx="3"/>
+<text class="sub" x="346" y="1296" text-anchor="middle">the same functions as in the exte…</text>
+<rect class="tag" x="450" y="1411" width="163" height="17" rx="3"/>
+<text class="sub" x="532" y="1424" text-anchor="middle">changes the open document</text>
+<rect class="tag" x="296" y="1231" width="101" height="17" rx="3"/>
+<text class="sub" x="346" y="1244" text-anchor="middle">finds pipelines</text>
+<rect class="tag" x="283" y="1473" width="126" height="17" rx="3"/>
+<text class="sub" x="346" y="1486" text-anchor="middle">runs a command step</text>
+<rect class="tag" x="367" y="853" width="206" height="17" rx="3"/>
+<text class="sub" x="470" y="866" text-anchor="middle">the demo uses the same functions</text>
+</svg>

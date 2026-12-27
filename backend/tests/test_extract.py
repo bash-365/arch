@@ -12,8 +12,8 @@ def read(only=None, **files):
     return extract(SourceTree(files=clean), "demo", only)
 
 
-def tree(files):
-    return extract(SourceTree(files={k: textwrap.dedent(v) for k, v in files.items()}), "demo")
+def tree(files, name="demo"):
+    return extract(SourceTree(files={k: textwrap.dedent(v) for k, v in files.items()}), name)
 
 
 COMPOSE = """
@@ -299,15 +299,58 @@ def test_fleet():
                 - {name: site, slug: site, submodule_path: projects/site, repo_url: "https://github.com/o/site"}
                 - {name: theme, slug: theme, submodule_path: projects/theme, repo_url: "https://github.com/o/theme"}
             """,
+            "_data/fleet.yml": "# settings\nhub:\n  repo: bamr87/bamr87\n\n  # whose\n  owners: [o]\nother: [a: {]\n",
             "projects/site/_config.yml": 'remote_theme             : "o/theme"\n',
             "projects/site/.github/workflows/ci.yml": "jobs:\n  a:\n    uses: bamr87/bamr87/.github/workflows/ci.yml@v2\n",
-        }
+        },
+        name="",
     )
     assert {(r.from_, r.to, r.label) for r in x.model.relations} == {
         ("site", "theme", "theme"),
         ("site", "hub", "shared CI"),
     }
     assert x.unread == ["theme"] and "1 of 2 repos" in x.warnings[0]
+    assert x.model.name == "bamr87 fleet"
+    assert Index(x.model).by_id["hub"].properties == {"repo": "bamr87/bamr87"}
+
+
+REGISTRY_OF_AN_ORG = {
+    "_data/projects.yml": """
+        - {name: app, repo_url: "https://github.com/Org/app", live_url: null}
+        - {name: theirs, repo_url: "https://github.com/someone/theirs"}
+    """,
+    "_data/fleet.yml": "hub:\n  repo: org/.github\n  owners: [org]\nframework: {repo: base/hub, ref: v2}\n",
+}
+
+
+@pytest.mark.parametrize("at", ["", ".github/"])
+def test_the_registry_of_another_owner(at):
+    """An organization keeps its registry in `.github`, and has no submodules: its repositories are beside it."""
+    x = tree(
+        {
+            **{at + path: text for path, text in REGISTRY_OF_AN_ORG.items()},
+            "app/.github/workflows/ci.yml": "jobs:\n  a:\n    uses: base/hub/.github/workflows/ci.yml@v2\n",
+            "theirs/README.md": "# not ours, and not read",
+        },
+        name="",
+    )
+    by = Index(x.model).by_id
+    assert x.used == ["fleet"] and x.model.name == "org fleet"
+    assert (by["hub"].name, by["hub"].properties["repo"]) == (".github", "org/.github")
+    assert (by["app"].external, by["theirs"].external, by["framework"].external) == (False, True, True)
+    found = {(r.from_, r.to, r.label) for r in x.model.relations}
+    assert ("hub", "framework", "framework") in found
+    # Only beside the clones is there code to say what a repository uses.
+    assert (("app", "framework", "shared CI") in found) == bool(at)
+    assert x.folders == ({".github": "hub", "app": "app"} if at else {".": "hub"})
+    assert x.unread == ([] if at else ["app"])
+
+
+def test_a_list_of_projects_is_not_a_fleet():
+    rows = REGISTRY_OF_AN_ORG["_data/projects.yml"]
+    for settings in ("", "hub: x", "hub: {owners: [org]}", "hub: ["):
+        x = tree({"_data/projects.yml": rows, "_data/fleet.yml": settings, "_config.yml": "title: A site\n"})
+        assert "fleet" not in x.used
 
 
 def test_nothing_to_read_is_an_empty_model():
@@ -326,3 +369,105 @@ def test_a_folder_is_read_without_leaving_it(tmp_path):
     assert t.read("../outside.yml") == ""
     assert t.read("docker-compose.yml") == ""
     assert t.paths() == ["docker-compose.yml"]
+
+
+K8S = "apiVersion: apps/v1\nkind: Deployment\nmetadata: {name: api}\nspec:\n  "
+AWKWARD = {
+    "a port that is a placeholder": {
+        "a.yaml": K8S + "template: {spec: {containers: [{image: x, ports: [{containerPort: <port>}]}]}}\n"
+    },
+    "ports that are numbers": {"a.yaml": K8S + "template: {spec: {containers: [{image: x, ports: [80]}]}}\n"},
+    "replicas from a variable": {"a.yaml": K8S + "replicas: ${N}\n"},
+    "a workload without a spec": {"a.yaml": K8S.replace("spec:\n  ", "spec: todo\n")},
+    "a very long name": {"a.yaml": K8S.replace("name: api", f"name: {'a' * 200}") + "replicas: 1\n"},
+    "a service called by a number": {"a/compose.yml": "services: {1984: {image: x, depends_on: b}, b: {image: y}}"},
+    "too many replicas": {"a/compose.yml": "services: {a: {image: x, deploy: {replicas: 5000}}}"},
+    "a port that cannot be": {"a/compose.yml": "services: {a: {image: x, ports: ['99999:99999']}}"},
+    "openapi paths in a list": {"openapi.json": '{"paths": [1]}'},
+    "openapi with a text for info": {"openapi.json": '{"info": "x", "paths": {"/a": {"get": {}}}}'},
+    "dependencies in a list": {"package.json": '{"dependencies": ["react"]}', "src/a.ts": "", "src/b.ts": ""},
+    "two targets at once": {
+        "p/__init__.py": "",
+        "p/a.py": "from django.db import models\nclass A(models.Model):\n  a.b = models.TextField()\n",
+    },
+    "a trigger that is a number": {".github/workflows/a.yml": "on: 1\njobs: {}\n"},
+    "a registry that is not YAML": {"_data/projects.yml": "{{{ submodule_path: x"},
+}
+
+
+@pytest.mark.parametrize("files", AWKWARD.values(), ids=AWKWARD.keys())
+def test_one_odd_file_does_not_lose_the_rest(files):
+    x = extract(SourceTree(files={**files, "docker-compose.yml": "services: {fine: {image: x}}"}), "demo")
+    if "_data/projects.yml" in files:
+        assert "not readable as YAML" in x.warnings[0]
+    else:
+        assert "fine" in Index(x.model).by_id
+
+
+def test_a_file_that_is_read_in_part_is_named():
+    x = tree({"openapi.json": '{"paths": [1]}'})
+    assert x.warnings == ["openapi.json: read only in part, something in it has an unexpected shape (AttributeError)"]
+
+
+def test_a_default_in_a_variable_is_the_value():
+    x = tree({"compose.yml": "services: {a: {image: x, deploy: {replicas: '${N:-2}'}}}"})
+    assert Index(x.model).by_id["a"].replicas == 2
+
+
+def test_code_belongs_to_the_service_that_serves_it():
+    x = tree(
+        {
+            "compose.yml": """
+                services:
+                  migrate: {build: ., command: migrate}
+                  worker: {build: .}
+                  admin: {build: ., profiles: [tools], ports: ["9000:9000"]}
+                  shell: {build: .}
+                  app: {build: ., ports: ["8000:8000"]}
+            """,
+            "requirements.txt": "django",
+            "shop/__init__.py": "",
+            "shop/orders.py": "",
+        }
+    )
+    by = Index(x.model).by_id
+    assert by["app-orders"].parent == "app" and by["app"].technology == "Python, Django"
+
+
+def test_fixtures_and_examples_are_not_the_system():
+    other = "services: {%s: {image: x}}"
+    x = tree(
+        {
+            "compose.yml": other % "ours",
+            "src/test/fixtures/site/compose.yml": other % "fixture",
+            "examples/compose.yml": other % "example",
+            "examples/main.tf": 'resource "aws_db_instance" "example_db" {}',
+        }
+    )
+    assert {e.id for e in x.model.elements} == {"demo", "ours"}
+
+
+def test_a_graph_database_next_to_the_sql_one_does_not_hide_it():
+    x = tree(
+        {
+            "compose.yml": """
+                services:
+                  api: {build: ., ports: ["1:1"], depends_on: [graph, db]}
+                  graph: {image: "neo4j:5"}
+                  db: {image: "postgres:18"}
+            """,
+            "schema.sql": "CREATE TABLE users (id int PRIMARY KEY);",
+        }
+    )
+    assert x.model.entities[0].store == "db"
+
+
+def test_a_place_and_a_service_can_share_a_name():
+    x = tree(
+        {
+            "compose.yml": "services: {app: {image: x}}",
+            "main.tf": 'resource "aws_vpc" "app" {}\nresource "aws_ecs_service" "web" { network = aws_vpc.app.id }',
+        }
+    )
+    by = Index(x.model).by_id
+    assert (by["app"].kind, by["app-node"].kind, by["web"].runs_on) == ("container", "node", ["app-node"])

@@ -33,8 +33,9 @@ def test_every_generator_on_every_reference(path, id):
         assert "needs" in str(e)
         return
     assert first and first == files(model, id), "the same model gives the same files"
-    for name, content in first.items():
-        assert content.endswith("\n") and not name.startswith(("/", ".."))
+    for f in generate(model, id):
+        assert not f.path.startswith(("/", ".."))
+        assert f.content.endswith("\n") or f.data or f.path == ".nojekyll", f.path
 
 
 def test_unknown_options_are_refused(shop: Model):
@@ -161,3 +162,19 @@ def test_the_schema_accepts_the_references(path):
     Draft202012Validator.check_schema(schema)
     document = YAML(typ="safe").load(path.read_text())
     assert list(Draft202012Validator(schema).iter_errors(json.loads(json.dumps(document)))) == []
+
+
+def test_the_entity_diagram_can_be_drawn_around_one(shop: Model):
+    whole = files(shop, "mermaid")["entities.mmd"]
+    ids = [e.id for e in shop.entities]
+    assert all(f"n_{id}" in whole for id in ids)
+    lonely = shop.model_copy(deep=True)
+    lonely.entities.append(lonely.entities[0].model_copy(update={"id": "alone", "name": "Alone"}, deep=True))
+    assert files(lonely, "mermaid", entity="alone")["entities.mmd"].count("{\n") == 1
+    child = next(e for e in shop.entities if any(f.ref for f in e.fields))
+    parent = next(f.ref for f in child.fields if f.ref).split(".")[0]
+    for around in (child.id, parent):
+        near = files(lonely, "mermaid", entity=around)["entities.mmd"]
+        assert f"n_{child.id}" in near and f"n_{parent}" in near and "n_alone" not in near
+    with pytest.raises(CannotGenerate, match="no entity"):
+        files(shop, "mermaid", entity="gone")

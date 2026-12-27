@@ -2,6 +2,7 @@ import { Plus, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import type { Constraint, Decision, Model, Quality, Selector } from '../lib/api';
 import { KINDS, TYPES } from '../lib/kinds';
+import { useLinked } from '../lib/hooks';
 import { freeId } from '../lib/model';
 import { useModel, useStudio } from '../lib/store';
 import { Button, type Choice, Empty, IconButton, ManyField, SelectField, TextField } from '../ui/ui';
@@ -47,9 +48,15 @@ const today = () => new Date().toLocaleDateString('sv');
 export function Decisions() {
   const model = useModel();
   const { edit } = useStudio();
-  const [tab, setTab] = useState<Tab>('decisions');
-  const [picked, setPicked] = useState('');
-  const items = model[tab];
+  const [picked, setPicked] = useState(useLinked().select);
+  const [tab, setTab] = useState<Tab>(
+    () => (Object.keys(TABS) as Tab[]).find((t) => model[t].some((x) => x.id === picked)) ?? 'decisions',
+  );
+  // What waits for an answer comes first.
+  const items =
+    tab === 'decisions'
+      ? model.decisions.toSorted((a, b) => Number(b.status === 'proposed') - Number(a.status === 'proposed'))
+      : model[tab];
   const item = items.find((x) => x.id === picked) ?? items[0];
 
   const add = () => {
@@ -66,6 +73,7 @@ export function Decisions() {
           decision: '',
           consequences: '',
           elements: [],
+          source: '',
         });
       if (tab === 'qualities')
         m.qualities.push({ id, attribute: 'performance', scenario: 'When…', measure: '', elements: [] });
@@ -87,10 +95,10 @@ export function Decisions() {
     });
 
   const rows = {
-    decisions: model.decisions.map((d) => ({
+    decisions: (tab === 'decisions' ? (items as Decision[]) : []).map((d) => ({
       id: d.id,
       title: d.title,
-      note: [d.status, d.date].filter(Boolean).join(', '),
+      note: [d.status, d.date, d.source ? 'from the code' : ''].filter(Boolean).join(', '),
     })),
     qualities: model.qualities.map((q) => ({ id: q.id, title: q.scenario, note: q.attribute })),
     constraints: model.constraints.map((c) => ({ id: c.id, title: c.description, note: c.severity })),
@@ -177,6 +185,12 @@ function DecisionForm({ d }: { d: Decision }) {
   const change = useItem('decisions', d.id);
   return (
     <>
+      {d.source && (
+        <p className="text-[13px] text-dim">
+          A summary of the record <code className="font-mono text-xs">{d.source}</code>. Change it there, and
+          Drift brings a new status here.
+        </p>
+      )}
       <TextField
         label="Title"
         value={d.title}

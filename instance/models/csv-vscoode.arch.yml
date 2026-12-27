@@ -1,0 +1,560 @@
+schema: arch-model/v1
+name: csv-vscoode
+description: 'CSV Grid Editor: a VS Code extension that edits CSV and TSV files in a spreadsheet grid, with Excel-style
+  filters, SQL queries and re-runnable pipelines.'
+owner: BASH Consulting
+elements:
+  - id: csv-vscoode
+    kind: system
+    type: system
+    name: csv-vscoode
+    description: 'CSV Grid Editor: a VS Code extension that edits CSV and TSV files in a spreadsheet grid, with
+      Excel-style filters, SQL queries and re-runnable pipelines.'
+    url: https://apps.bash-365.com/csv-vscode/
+  - id: bamr87-bamr87
+    kind: system
+    type: system
+    name: bamr87/bamr87
+    external: true
+    description: The fleet's hub. Its shared workflows run in this repository's automation.
+  - id: ci
+    kind: container
+    type: pipeline
+    name: CI
+    description: Automation on GitHub, started by push, pull request, workflow dispatch, issue comment.
+    technology: GitHub Actions
+    parent: csv-vscoode
+  - id: wf-ci
+    kind: component
+    type: pipeline
+    name: CI
+    description: Runs on pull_request, push.
+    parent: ci
+    source: .github/workflows/ci.yml
+  - id: wf-claude
+    kind: component
+    type: pipeline
+    name: Claude
+    description: Runs on issue_comment, pull_request_review_comment, pull_request_review, issues.
+    parent: ci
+    source: .github/workflows/claude.yml
+  - id: wf-docs
+    kind: component
+    type: pipeline
+    name: docs
+    description: Runs on push, pull_request, workflow_dispatch.
+    parent: ci
+    source: .github/workflows/docs.yml
+  - id: wf-markdown-oneline
+    kind: component
+    type: pipeline
+    name: markdown-oneline
+    description: Runs on pull_request, push.
+    parent: ci
+    source: .github/workflows/markdown-oneline.yml
+  - id: wf-release
+    kind: component
+    type: pipeline
+    name: release
+    description: Runs on push, workflow_dispatch.
+    parent: ci
+    source: .github/workflows/release.yml
+  - id: csv-grid-editor-site
+    kind: container
+    type: webapp
+    name: Documentation site
+    description: Documentation site for the CSV Grid Editor VS Code extension, published at 
+      https://apps.bash-365.com/csv-vscode.
+    technology: TypeScript, Astro
+    parent: csv-vscoode
+    url: https://apps.bash-365.com/csv-vscode/
+    source: site/package.json
+  - id: csv-grid-editor-site-content-config
+    kind: component
+    type: module
+    name: content.config
+    technology: TypeScript
+    parent: csv-grid-editor-site
+    source: site/src/content.config.ts
+    description: Which pages the site has. They are made from the repository's own documents.
+  - id: csv-grid-editor-site-scripts
+    kind: component
+    type: module
+    name: scripts
+    technology: TypeScript
+    parent: csv-grid-editor-site
+    source: site/src/scripts/demo.ts
+    description: The demo of the grid that runs in a browser.
+  - id: csv-grid-viewer
+    kind: container
+    type: desktop
+    name: CSV Grid Editor
+    description: 'Spreadsheet-style grid for CSV and TSV files: edit, Excel-style filters, statistics, charts, SQL
+      queries and repeatable data pipelines.'
+    technology: TypeScript, VS Code extension
+    parent: csv-vscoode
+    source: package.json
+  - id: csv-grid-viewer-core
+    kind: component
+    type: module
+    name: core
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/core
+    description: Parsing, edits, filters, pipelines and statistics as pure functions. The extension, the grid 
+      and the tests share it.
+    tags:
+      - pure
+  - id: csv-grid-viewer-csveditorprovider
+    kind: component
+    type: module
+    name: csvEditorProvider
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/csvEditorProvider.ts
+    description: 'The custom editor: opens a file in the grid, and answers what the grid asks.'
+    tags:
+      - host
+  - id: csv-grid-viewer-documentmodel
+    kind: component
+    type: module
+    name: documentModel
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/documentModel.ts
+    description: The text document as a table. Every change to data is an edit of the document, so undo and 
+      save are VS Code's own.
+    tags:
+      - host
+  - id: csv-grid-viewer-exportcommands
+    kind: component
+    type: module
+    name: exportCommands
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/exportCommands.ts
+    description: Writes the file or a selection as JSON, Markdown, HTML, SQL or with another delimiter.
+    tags:
+      - host
+  - id: csv-grid-viewer-extension
+    kind: component
+    type: module
+    name: extension
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/extension.ts
+    description: Starts the extension and registers its commands.
+    tags:
+      - host
+  - id: csv-grid-viewer-pipelineevaluator
+    kind: component
+    type: module
+    name: pipelineEvaluator
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/pipelineEvaluator.ts
+    description: 'Runs the steps of a pipeline that evaluate code: expressions, scripts and commands.'
+    tags:
+      - host
+  - id: csv-grid-viewer-pipelines
+    kind: component
+    type: module
+    name: pipelines
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/pipelines.ts
+    description: Finds the pipelines of a workspace and runs them on demand, on open or on save. Decides 
+      whether steps with code may run.
+    tags:
+      - host
+  - id: csv-grid-viewer-settings
+    kind: component
+    type: module
+    name: settings
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/settings.ts
+    description: Reads the settings of the extension.
+    tags:
+      - host
+  - id: csv-grid-viewer-sqlengine
+    kind: component
+    type: module
+    name: sqlEngine
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/sqlEngine.ts
+    description: Puts the whole file into an in-memory SQLite database and runs a query on it.
+    tags:
+      - host
+  - id: csv-grid-viewer-sqlloader
+    kind: component
+    type: module
+    name: sqlLoader
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/sqlLoader.ts
+    description: Loads SQLite, compiled to WebAssembly, when the first query needs it.
+    tags:
+      - host
+  - id: csv-grid-viewer-statusbar
+    kind: component
+    type: module
+    name: statusBar
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/statusBar.ts
+    description: Shows the delimiter, the column and the pipelines of the open file.
+    tags:
+      - host
+  - id: csv-grid-viewer-textmode
+    kind: component
+    type: module
+    name: textMode
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/textMode.ts
+    description: Colours the columns of a CSV file that is open as text, and reports rows with the wrong 
+      number of fields.
+    tags:
+      - host
+  - id: csv-grid-viewer-views
+    kind: component
+    type: module
+    name: views
+    technology: TypeScript
+    parent: csv-grid-viewer
+    source: src/views
+    description: 'The sidebar: settings, pipelines and files.'
+    tags:
+      - host
+  - id: data-worker
+    kind: person
+    type: user
+    name: Data worker
+    description: Reads, cleans and queries delimited files in VS Code.
+  - id: reader
+    kind: person
+    type: user
+    name: Reader
+    description: Looks for a guide, or tries the grid in a browser.
+    zone: public
+  - id: webview
+    kind: component
+    type: module
+    name: webview
+    description: The grid, the find bar, the dialogs and the panels. Runs in a browser context without Node.
+    technology: TypeScript, Tabulator, Chart.js
+    parent: csv-grid-viewer
+    tags:
+      - webview
+  - id: workspace-files
+    kind: container
+    type: storage
+    name: Workspace files
+    description: The CSV and TSV files, and the pipelines beside them (`*.csvpipe.json`). They stay on this 
+      computer.
+    parent: csv-vscoode
+    zone: private
+    data: confidential
+  - id: shell
+    kind: system
+    type: system
+    name: Shell commands
+    description: Programs that a pipeline names, such as pandas, jq or Miller. They get the table on standard 
+      input.
+    external: true
+    zone: private
+  - id: marketplaces
+    kind: system
+    type: system
+    name: Visual Studio Marketplace and Open VSX
+    description: Where people install the extension from.
+    external: true
+    zone: public
+    url: https://marketplace.visualstudio.com/items?itemName=bash-365.csv-grid-viewer
+relations:
+  - from: csv-grid-viewer-csveditorprovider
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/csvEditorProvider.ts
+  - from: csv-grid-viewer-csveditorprovider
+    to: csv-grid-viewer-documentmodel
+    kind: depends
+    source: src/csvEditorProvider.ts
+  - from: csv-grid-viewer-csveditorprovider
+    to: csv-grid-viewer-exportcommands
+    kind: depends
+    source: src/csvEditorProvider.ts
+  - from: csv-grid-viewer-csveditorprovider
+    to: csv-grid-viewer-settings
+    kind: depends
+    source: src/csvEditorProvider.ts
+  - from: csv-grid-viewer-csveditorprovider
+    to: csv-grid-viewer-sqlengine
+    kind: depends
+    source: src/csvEditorProvider.ts
+  - from: csv-grid-viewer-csveditorprovider
+    to: csv-grid-viewer-sqlloader
+    kind: depends
+    source: src/csvEditorProvider.ts
+  - from: csv-grid-viewer-documentmodel
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/documentModel.ts
+  - from: csv-grid-viewer-documentmodel
+    to: csv-grid-viewer-settings
+    kind: depends
+    source: src/documentModel.ts
+  - from: csv-grid-viewer-exportcommands
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/exportCommands.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-csveditorprovider
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-documentmodel
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-exportcommands
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-pipelines
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-settings
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-statusbar
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-textmode
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-extension
+    to: csv-grid-viewer-views
+    kind: depends
+    source: src/extension.ts
+  - from: csv-grid-viewer-pipelineevaluator
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/pipelineEvaluator.ts
+  - from: csv-grid-viewer-pipelines
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/pipelines.ts
+  - from: csv-grid-viewer-pipelines
+    to: csv-grid-viewer-pipelineevaluator
+    kind: depends
+    source: src/pipelines.ts
+  - from: csv-grid-viewer-pipelines
+    to: csv-grid-viewer-sqlengine
+    kind: depends
+    source: src/pipelines.ts
+  - from: csv-grid-viewer-pipelines
+    to: csv-grid-viewer-sqlloader
+    kind: depends
+    source: src/pipelines.ts
+  - from: csv-grid-viewer-sqlengine
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/sqlEngine.ts
+  - from: csv-grid-viewer-statusbar
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/statusBar.ts
+  - from: csv-grid-viewer-statusbar
+    to: csv-grid-viewer-settings
+    kind: depends
+    source: src/statusBar.ts
+  - from: csv-grid-viewer-statusbar
+    to: csv-grid-viewer-textmode
+    kind: depends
+    source: src/statusBar.ts
+  - from: csv-grid-viewer-textmode
+    to: csv-grid-viewer-core
+    kind: depends
+    source: src/textMode.ts
+  - from: csv-grid-viewer-textmode
+    to: csv-grid-viewer-settings
+    kind: depends
+    source: src/textMode.ts
+  - from: csv-grid-viewer-views
+    to: csv-grid-viewer-settings
+    kind: depends
+    source: src/views/settingsView.ts
+  - from: wf-ci
+    to: bamr87-bamr87
+    label: standard-ci.yml
+    source: .github/workflows/ci.yml
+  - from: data-worker
+    to: csv-grid-viewer
+    label: edits and queries files
+    technology: VS Code
+  - from: data-worker
+    to: webview
+    label: works in the grid
+  - from: reader
+    to: csv-grid-editor-site
+    label: reads the guides
+    technology: HTTPS
+  - from: csv-grid-viewer-csveditorprovider
+    to: webview
+    kind: calls
+    label: sends the table, and gets edits back
+    technology: VS Code webview messages
+  - from: webview
+    to: csv-grid-viewer-core
+    kind: depends
+    label: the same functions as in the extension
+  - from: csv-grid-viewer-documentmodel
+    to: workspace-files
+    kind: writes
+    label: changes the open document
+    technology: VS Code edits
+  - from: csv-grid-viewer-pipelines
+    to: workspace-files
+    kind: reads
+    label: finds pipelines
+  - from: csv-grid-viewer-pipelineevaluator
+    to: shell
+    kind: calls
+    label: runs a command step
+    technology: standard input and output
+  - from: csv-grid-editor-site-scripts
+    to: csv-grid-viewer-core
+    kind: depends
+    label: the demo uses the same functions
+  - from: wf-release
+    to: marketplaces
+    kind: writes
+    label: publishes a version
+    technology: HTTPS
+  - from: wf-docs
+    to: csv-grid-editor-site
+    kind: writes
+    label: builds and deploys
+    technology: GitHub Pages
+views:
+  - id: landscape
+    name: Landscape
+    kind: landscape
+  - id: containers
+    name: Containers
+  - id: ci-components
+    name: CI components
+    kind: component
+    scope: ci
+  - id: csv-grid-editor-site-components
+    name: csv-grid-editor-site components
+    kind: component
+    scope: csv-grid-editor-site
+  - id: csv-grid-viewer-components
+    name: csv-grid-viewer components
+    kind: component
+    scope: csv-grid-viewer
+decisions:
+  - id: record-architecture-decisions
+    title: Record architecture decisions
+    status: accepted
+    date: '2026-11-27'
+    context: Decisions that are hard to reverse (stack, data model, security model, public interfaces) get 
+      made in issues, PR threads and chat, and the reasoning is lost. New contributors, human or agent, then 
+      re-open settled questions or undo them by accident.
+    options:
+      - '**A single `DECISIONS.md` log** — harder to link, review and supersede one decision at a time.'
+      - '**Decisions in issues only** — not versioned with the code, and lost when the tracker changes.'
+    decision: Record every such decision as an Architecture Decision Record in `docs/adr/NNNN-slug.md`, in the
+      fleet format (decision D2 of the bamr87 SDLC harmonization), indexed in `docs/adr/README.md`, and merged
+      in or before the PR that implements it. `AGENTS.md § Conventions` points here.
+    consequences: "- The reason behind each lasting choice is one link away.\n- Agents can check a proposed change
+      against accepted ADRs before making it.\n\n- A small writing cost on the PRs that need an ADR."
+    source: docs/adr/0001-record-architecture-decisions.md
+flows:
+  - id: edit-a-cell
+    name: Edit a cell and save
+    description: 'The text document stays the source of truth, so undo, save and Git work as for any file. Files:
+      src/csvEditorProvider.ts, src/documentModel.ts, src/core/edits.ts.'
+    steps:
+      - from: data-worker
+        to: webview
+        message: types into a cell
+      - from: webview
+        to: csv-grid-viewer-csveditorprovider
+        message: sends the edit
+        kind: async
+      - from: csv-grid-viewer-csveditorprovider
+        to: csv-grid-viewer-documentmodel
+        message: applies it
+      - from: csv-grid-viewer-documentmodel
+        to: csv-grid-viewer-core
+        message: makes the new text
+      - from: csv-grid-viewer-documentmodel
+        to: workspace-files
+        message: changes the open document, which VS Code saves
+  - id: run-a-pipeline
+    name: Run a pipeline
+    description: 'Steps that evaluate code run only in a workspace that the person trusts, and only while `csv.pipelines.allowScripts`
+      is on. Files: src/pipelines.ts, src/pipelineEvaluator.ts.'
+    steps:
+      - from: data-worker
+        to: csv-grid-viewer-pipelines
+        message: runs a pipeline on the open file
+      - from: csv-grid-viewer-pipelines
+        to: workspace-files
+        message: reads the steps
+      - from: csv-grid-viewer-pipelines
+        to: csv-grid-viewer-core
+        message: runs the steps without code
+      - from: csv-grid-viewer-pipelines
+        to: csv-grid-viewer-pipelineevaluator
+        message: runs the steps with code, when they are allowed
+      - from: csv-grid-viewer-pipelineevaluator
+        to: shell
+        message: gives a command the table
+      - from: csv-grid-viewer-pipelines
+        to: data-worker
+        message: shows the result, or puts it into the file
+        kind: return
+qualities:
+  - id: large-files
+    attribute: performance
+    scenario: Somebody opens a file with 100,000 rows.
+    measure: 'The grid shows them all and stays smooth: that is the default of `csv.maxRows` (README.md).'
+    elements:
+      - webview
+  - id: a-step-that-hangs
+    attribute: reliability
+    scenario: An expression or a script of a pipeline does not end.
+    measure: It is stopped after 10 seconds, if `csv.pipelines.timeoutMs` says nothing else 
+      (src/pipelines.ts:34).
+    elements:
+      - csv-grid-viewer-pipelineevaluator
+  - id: old-editors
+    attribute: compatibility
+    scenario: Somebody uses VS Code 1.90, the oldest version that is supported.
+    measure: 'The extension works: its code is built for Node 20 (esbuild.mjs).'
+    elements:
+      - csv-grid-viewer
+constraints:
+  - id: core-is-pure
+    description: The core runs in the extension, in the grid and in the tests, so it never imports VS Code or 
+      the DOM (AGENTS.md).
+    source:
+      tag: pure
+    target:
+      tag: host
+  - id: grid-has-no-node
+    description: The grid runs in a browser context. It asks the extension by message and never imports its 
+      modules (AGENTS.md).
+    source:
+      tag: webview
+    target:
+      tag: host

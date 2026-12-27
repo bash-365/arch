@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1624" height="1544" viewBox="-32 -64 1624 1544" role="img" aria-label="bash-365.com: CI components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1624" height="1544"/>
+<text class="name" x="0" y="-30">bash-365.com: CI components</text>
+<rect class="grp" x="0" y="228" width="1560" height="860" rx="6"/>
+<text class="name" x="14" y="254">bash-365.com</text>
+<rect class="grp" x="28" y="272" width="1504" height="560" rx="6"/>
+<text class="name" x="42" y="298">CI</text>
+<path class="line" d="M904 408C904 816 532 816 532 1224" marker-end="url(#tip)"/>
+<path class="line" d="M1400 408C1400 816 532 816 532 1224" marker-end="url(#tip)"/>
+<path class="line" d="M904 540C904 882 780 882 780 1224" marker-end="url(#tip)"/>
+<path class="line" d="M1400 540C1400 882 780 882 780 1224" marker-end="url(#tip)"/>
+<path class="line" d="M1152 672C1152 948 532 948 532 1224" marker-end="url(#tip)"/>
+<path class="line" d="M160 804C160 1014 532 1014 532 1224" marker-end="url(#tip)"/>
+<path class="line" d="M408 804C408 1014 780 1014 780 1224" marker-end="url(#tip)"/>
+<path class="line" d="M656 804C656 1014 780 1014 780 1224" marker-end="url(#tip)"/>
+<path class="line" d="M904 804C904 1014 780 1014 780 1224" marker-end="url(#tip)"/>
+<path class="line" d="M780 92C780 182 780 182 780 272" marker-end="url(#tip)"/>
+<path class="line" d="M780 832C780 1028 1028 1028 1028 1224" marker-end="url(#tip)"/>
+<path class="line" d="M780 832C780 1094 532 1094 532 1356" marker-end="url(#tip)"/>
+<path class="line" d="M780 832C780 1094 1028 1094 1028 1356" marker-end="url(#tip)"/>
+<path class="line" d="M780 832C780 1094 780 1094 780 1356" marker-end="url(#tip)"/>
+<path class="line" d="M780 832C780 900 780 900 780 968" marker-end="url(#tip)"/>
+<path class="line async" d="M780 1356C780 1094 780 1094 780 832" marker-end="url(#tip)"/>
+<rect class="box compute" x="56" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="342">Azure Static Web Apps</text>
+<text class="sub t-compute" x="70" y="360">pipeline</text>
+<text class="sub" x="70" y="376">Runs on push, pull_request,</text>
+<text class="sub" x="70" y="392">workflow_dispatch.</text>
+<rect class="box compute" x="304" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="342">Brain refresh</text>
+<text class="sub t-compute" x="318" y="360">pipeline</text>
+<text class="sub" x="318" y="376">Runs on schedule,</text>
+<text class="sub" x="318" y="392">workflow_dispatch.</text>
+<rect class="box compute" x="552" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="342">Build &amp; validate</text>
+<text class="sub t-compute" x="566" y="360">pipeline</text>
+<text class="sub" x="566" y="376">Runs on push, pull_request.</text>
+<rect class="box compute" x="800" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="814" y="342">CI</text>
+<text class="sub t-compute" x="814" y="360">pipeline</text>
+<text class="sub" x="814" y="376">Runs on pull_request, push.</text>
+<rect class="box compute" x="1048" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="1062" y="342">Claude</text>
+<text class="sub t-compute" x="1062" y="360">pipeline</text>
+<text class="sub" x="1062" y="376">Runs on issue_comment,</text>
+<text class="sub" x="1062" y="392">pull_request_review_comment, …</text>
+<rect class="box compute" x="1296" y="316" width="208" height="92" rx="6"/>
+<text class="name" x="1310" y="342">Conformance</text>
+<text class="sub t-compute" x="1310" y="360">pipeline</text>
+<text class="sub" x="1310" y="376">Runs on pull_request, push.</text>
+<rect class="box compute" x="56" y="448" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="474">Content gardener</text>
+<text class="sub t-compute" x="70" y="492">pipeline</text>
+<text class="sub" x="70" y="508">Runs on schedule,</text>
+<text class="sub" x="70" y="524">workflow_dispatch.</text>
+<rect class="box compute" x="304" y="448" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="474">Content loop</text>
+<text class="sub t-compute" x="318" y="492">pipeline</text>
+<text class="sub" x="318" y="508">Runs on schedule,</text>
+<text class="sub" x="318" y="524">workflow_dispatch.</text>
+<rect class="box compute" x="552" y="448" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="474">Content review (weekly)</text>
+<text class="sub t-compute" x="566" y="492">pipeline</text>
+<text class="sub" x="566" y="508">Runs on schedule,</text>
+<text class="sub" x="566" y="524">workflow_dispatch.</text>
+<rect class="box compute" x="800" y="448" width="208" height="92" rx="6"/>
+<text class="name" x="814" y="474">LinkedIn publish</text>
+<text class="sub t-compute" x="814" y="492">pipeline</text>
+<text class="sub" x="814" y="508">Runs on push, schedule,</text>
+<text class="sub" x="814" y="524">workflow_dispatch.</text>
+<rect class="box compute" x="1048" y="448" width="208" height="92" rx="6"/>
+<text class="name" x="1062" y="474">LinkedIn revisit (weekl…</text>
+<text class="sub t-compute" x="1062" y="492">pipeline</text>
+<text class="sub" x="1062" y="508">Runs on schedule,</text>
+<text class="sub" x="1062" y="524">workflow_dispatch.</text>
+<rect class="box compute" x="1296" y="448" width="208" height="92" rx="6"/>
+<text class="name" x="1310" y="474">LinkedIn token health</text>
+<text class="sub t-compute" x="1310" y="492">pipeline</text>
+<text class="sub" x="1310" y="508">Runs on schedule,</text>
+<text class="sub" x="1310" y="524">workflow_dispatch.</text>
+<rect class="box compute" x="56" y="580" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="606">LinkedIn weekly feature</text>
+<text class="sub t-compute" x="70" y="624">pipeline</text>
+<text class="sub" x="70" y="640">Runs on schedule,</text>
+<text class="sub" x="70" y="656">workflow_dispatch.</text>
+<rect class="box compute" x="304" y="580" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="606">markdown-oneline</text>
+<text class="sub t-compute" x="318" y="624">pipeline</text>
+<text class="sub" x="318" y="640">Runs on pull_request, push.</text>
+<rect class="box compute" x="552" y="580" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="606">PR to upstream (amr-bas…</text>
+<text class="sub t-compute" x="566" y="624">pipeline</text>
+<text class="sub" x="566" y="640">Runs on schedule,</text>
+<text class="sub" x="566" y="656">workflow_dispatch.</text>
+<rect class="box compute" x="800" y="580" width="208" height="92" rx="6"/>
+<text class="name" x="814" y="606">Preacher (weekly doctri…</text>
+<text class="sub t-compute" x="814" y="624">pipeline</text>
+<text class="sub" x="814" y="640">Runs on schedule,</text>
+<text class="sub" x="814" y="656">workflow_dispatch.</text>
+<rect class="box compute" x="1048" y="580" width="208" height="92" rx="6"/>
+<text class="name" x="1062" y="606">Release</text>
+<text class="sub t-compute" x="1062" y="624">pipeline</text>
+<text class="sub" x="1062" y="640">Runs on push, workflow_dispatch.</text>
+<rect class="box compute" x="1296" y="580" width="208" height="92" rx="6"/>
+<text class="name" x="1310" y="606">Site health</text>
+<text class="sub t-compute" x="1310" y="624">pipeline</text>
+<text class="sub" x="1310" y="640">Runs on schedule,</text>
+<text class="sub" x="1310" y="656">workflow_dispatch.</text>
+<rect class="box compute" x="56" y="712" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="738">Verify</text>
+<text class="sub t-compute" x="70" y="756">pipeline</text>
+<text class="sub" x="70" y="772">Runs on pull_request, push,</text>
+<text class="sub" x="70" y="788">workflow_dispatch.</text>
+<rect class="box compute" x="304" y="712" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="738">X publish</text>
+<text class="sub t-compute" x="318" y="756">pipeline</text>
+<text class="sub" x="318" y="772">Runs on push, workflow_dispatch.</text>
+<rect class="box compute" x="552" y="712" width="208" height="92" rx="6"/>
+<text class="name" x="566" y="738">X token health</text>
+<text class="sub t-compute" x="566" y="756">pipeline</text>
+<text class="sub" x="566" y="772">Runs on schedule,</text>
+<text class="sub" x="566" y="788">workflow_dispatch.</text>
+<rect class="box compute" x="800" y="712" width="208" height="92" rx="6"/>
+<text class="name" x="814" y="738">zer0 doctor</text>
+<text class="sub t-compute" x="814" y="756">pipeline</text>
+<text class="sub" x="814" y="772">Runs on schedule, pull_request,</text>
+<text class="sub" x="814" y="788">workflow_dispatch.</text>
+<rect class="box edge" x="676" y="968" width="208" height="92" rx="6"/>
+<text class="name" x="690" y="994">jekyll</text>
+<text class="sub t-edge" x="690" y="1012">Jekyll</text>
+<text class="sub" x="690" y="1028">The public site of BASH</text>
+<text class="sub" x="690" y="1044">Consulting: services, articles …</text>
+<rect class="box compute ext" x="428" y="1224" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="1250">bamr87/bamr87</text>
+<text class="sub t-compute" x="442" y="1268">system</text>
+<text class="sub" x="442" y="1284">The fleet&#x27;s hub: shared</text>
+<text class="sub" x="442" y="1300">workflows, standards and the …</text>
+<rect class="box compute ext" x="676" y="1224" width="208" height="92" rx="6"/>
+<text class="name" x="690" y="1250">bamr87/zer0-CMS</text>
+<text class="sub t-compute" x="690" y="1268">system</text>
+<text class="sub" x="690" y="1284">The content platform. Its</text>
+<text class="sub" x="690" y="1300">reusable workflows check the …</text>
+<rect class="box people" x="676" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="690" y="26">Consultant</text>
+<text class="sub t-people" x="690" y="44">person</text>
+<text class="sub" x="690" y="60">Writes content and approves what</text>
+<text class="sub" x="690" y="76">the agents draft.</text>
+<rect class="box compute ext" x="924" y="1224" width="208" height="92" rx="6"/>
+<text class="name" x="938" y="1250">Azure Static Web Apps</text>
+<text class="sub t-compute" x="938" y="1268">system</text>
+<text class="sub" x="938" y="1284">Serves the site and runs its</text>
+<text class="sub" x="938" y="1300">functions on the same host.</text>
+<rect class="box compute ext" x="428" y="1356" width="208" height="92" rx="6"/>
+<text class="name" x="442" y="1382">Anthropic API</text>
+<text class="sub t-compute" x="442" y="1400">system</text>
+<text class="sub" x="442" y="1416">Claude models behind the chat</text>
+<text class="sub" x="442" y="1432">and the content lanes.</text>
+<rect class="box compute ext" x="676" y="1356" width="208" height="92" rx="6"/>
+<text class="name" x="690" y="1382">GitHub API</text>
+<text class="sub t-compute" x="690" y="1400">system</text>
+<text class="sub" x="690" y="1416">Holds the repository, its pull</text>
+<text class="sub" x="690" y="1432">requests and its issues. The …</text>
+<rect class="box compute ext" x="924" y="1356" width="208" height="92" rx="6"/>
+<text class="name" x="938" y="1382">LinkedIn and X</text>
+<text class="sub t-compute" x="938" y="1400">system</text>
+<text class="sub" x="938" y="1416">Where the scheduled lanes</text>
+<text class="sub" x="938" y="1432">publish posts.</text>
+<rect class="tag" x="668" y="807" width="101" height="17" rx="3"/>
+<text class="sub" x="718" y="820" text-anchor="middle">standard-ci.yml</text>
+<rect class="tag" x="897" y="807" width="138" height="17" rx="3"/>
+<text class="sub" x="966" y="820" text-anchor="middle">fleet-conformance.yml</text>
+<rect class="tag" x="785" y="873" width="113" height="17" rx="3"/>
+<text class="sub" x="842" y="886" text-anchor="middle">zer0-linkedin.yml</text>
+<rect class="tag" x="1033" y="873" width="113" height="17" rx="3"/>
+<text class="sub" x="1090" y="886" text-anchor="middle">zer0-linkedin.yml</text>
+<rect class="tag" x="782" y="939" width="120" height="17" rx="3"/>
+<text class="sub" x="842" y="952" text-anchor="middle">release-please.yml</text>
+<rect class="tag" x="292" y="1005" width="107" height="17" rx="3"/>
+<text class="sub" x="346" y="1018" text-anchor="middle">fleet-verify.yml</text>
+<rect class="tag" x="559" y="1005" width="70" height="17" rx="3"/>
+<text class="sub" x="594" y="1018" text-anchor="middle">zer0-x.yml</text>
+<rect class="tag" x="683" y="1005" width="70" height="17" rx="3"/>
+<text class="sub" x="718" y="1018" text-anchor="middle">zer0-x.yml</text>
+<rect class="tag" x="792" y="1005" width="101" height="17" rx="3"/>
+<text class="sub" x="842" y="1018" text-anchor="middle">zer0-doctor.yml</text>
+<rect class="tag" x="689" y="173" width="182" height="17" rx="3"/>
+<text class="sub" x="780" y="186" text-anchor="middle">merges drafts, sets switches</text>
+<rect class="tag" x="795" y="1019" width="219" height="17" rx="3"/>
+<text class="sub" x="904" y="1032" text-anchor="middle">deploys the site and the functions</text>
+<rect class="tag" x="606" y="1085" width="101" height="17" rx="3"/>
+<text class="sub" x="656" y="1098" text-anchor="middle">drafts articles</text>
+<rect class="tag" x="854" y="1085" width="101" height="17" rx="3"/>
+<text class="sub" x="904" y="1098" text-anchor="middle">publishes posts</text>
+<rect class="tag" x="671" y="1085" width="219" height="17" rx="3"/>
+<text class="sub" x="780" y="1098" text-anchor="middle">reads activity and directives, op…</text>
+<rect class="tag" x="730" y="891" width="101" height="17" rx="3"/>
+<text class="sub" x="780" y="904" text-anchor="middle">builds the site</text>
+<rect class="tag" x="671" y="1085" width="219" height="17" rx="3"/>
+<text class="sub" x="780" y="1098" text-anchor="middle">starts workflows on push and pull…</text>
+</svg>

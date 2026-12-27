@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="-32 -64 960 452" role="img" aria-label="csv-vscoode: Landscape">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="960" height="452"/>
+<text class="name" x="0" y="-30">csv-vscoode: Landscape</text>
+<path class="line" d="M552 178C620 178 620 46 688 46" marker-end="url(#tip)"/>
+<path class="line" d="M208 112C276 112 276 178 344 178" marker-end="url(#tip)"/>
+<path class="line" d="M208 244C276 244 276 178 344 178" marker-end="url(#tip)"/>
+<path class="line" d="M552 178C620 178 620 178 688 178" marker-end="url(#tip)"/>
+<path class="line" d="M552 178C620 178 620 310 688 310" marker-end="url(#tip)"/>
+<rect class="box compute" x="344" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="158">csv-vscoode</text>
+<text class="sub t-compute" x="358" y="176">system</text>
+<text class="sub" x="358" y="192">CSV Grid Editor: a VS Code</text>
+<text class="sub" x="358" y="208">extension that edits CSV and TS…</text>
+<rect class="box compute ext" x="688" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="26">bamr87/bamr87</text>
+<text class="sub t-compute" x="702" y="44">system</text>
+<text class="sub" x="702" y="60">The fleet&#x27;s hub. Its shared</text>
+<text class="sub" x="702" y="76">workflows run in this …</text>
+<rect class="box people" x="0" y="66" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="92">Data worker</text>
+<text class="sub t-people" x="14" y="110">person</text>
+<text class="sub" x="14" y="126">Reads, cleans and queries</text>
+<text class="sub" x="14" y="142">delimited files in VS Code.</text>
+<rect class="box people" x="0" y="198" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="224">Reader</text>
+<text class="sub t-people" x="14" y="242">person</text>
+<text class="sub" x="14" y="258">Looks for a guide, or tries the</text>
+<text class="sub" x="14" y="274">grid in a browser.</text>
+<rect class="box compute ext" x="688" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="158">Shell commands</text>
+<text class="sub t-compute" x="702" y="176">system</text>
+<text class="sub" x="702" y="192">Programs that a pipeline names,</text>
+<text class="sub" x="702" y="208">such as pandas, jq or Miller. …</text>
+<rect class="box compute ext" x="688" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="290">Visual Studio Marketpla…</text>
+<text class="sub t-compute" x="702" y="308">system</text>
+<text class="sub" x="702" y="324">Where people install the</text>
+<text class="sub" x="702" y="340">extension from.</text>
+<rect class="tag" x="570" y="103" width="101" height="17" rx="3"/>
+<text class="sub" x="620" y="116" text-anchor="middle">standard-ci.yml</text>
+<rect class="tag" x="216" y="136" width="120" height="17" rx="3"/>
+<text class="sub" x="276" y="149" text-anchor="middle">edits and queries…</text>
+<rect class="tag" x="222" y="202" width="107" height="17" rx="3"/>
+<text class="sub" x="276" y="215" text-anchor="middle">reads the guides</text>
+<rect class="tag" x="557" y="169" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="182" text-anchor="middle">runs a command step</text>
+<rect class="tag" x="557" y="235" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="248" text-anchor="middle">publishes a version</text>
+</svg>

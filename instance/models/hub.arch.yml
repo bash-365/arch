@@ -1,0 +1,169 @@
+schema: arch-model/v1
+name: .github
+description: "BASH Consulting's control plane: the registry of the organization's repositories, its settings and
+  its profile, as an instance of the bamr87 framework."
+owner: BASH Consulting
+elements:
+  - id: github
+    kind: system
+    type: system
+    name: .github
+    description: "BASH Consulting's control plane: the registry of the organization's repositories, its settings
+      and its profile, as an instance of the bamr87 framework."
+    url: https://github.com/bash-365/.github
+  - id: bamr87-bamr87
+    kind: system
+    type: system
+    name: bamr87/bamr87
+    external: true
+    description: 'The framework this instance is built with: its console, checks and shared workflows.'
+    url: https://github.com/bamr87/bamr87
+  - id: ci
+    kind: container
+    type: pipeline
+    name: CI
+    description: Automation on GitHub, started by schedule, pull request, workflow dispatch.
+    technology: GitHub Actions
+    parent: github
+  - id: wf-instance-check
+    kind: component
+    type: pipeline
+    name: instance-check
+    description: Runs on schedule, pull_request, workflow_dispatch.
+    parent: ci
+    source: .github/workflows/instance-check.yml
+  - id: maintainer
+    kind: person
+    type: user
+    name: Maintainer
+    description: Registers repositories, and runs the console on their own computer.
+  - id: visitor
+    kind: person
+    type: user
+    name: Visitor
+    description: Opens the organization's page on GitHub.
+    zone: public
+  - id: registry
+    kind: container
+    type: storage
+    name: Registry
+    description: 'Every repository this fleet lists: _data/projects.yml.'
+    technology: YAML
+    parent: github
+    data: public
+  - id: overlay
+    kind: container
+    type: storage
+    name: Settings overlay
+    description: "What differs from the framework's defaults: who owns the repositories, and which version of the
+      framework is used: _data/fleet.yml."
+    technology: YAML
+    parent: github
+    data: public
+  - id: profile
+    kind: container
+    type: webapp
+    name: Organization profile
+    description: 'The front page of the organization on GitHub: profile/README.md. Its list of projects is generated
+      from the registry.'
+    technology: Markdown
+    parent: github
+    zone: public
+    data: public
+    url: https://github.com/bash-365
+  - id: console
+    kind: system
+    type: system
+    name: Console
+    description: The framework's console, started with this repository as its data (`FLEET_HOME`).
+    external: true
+    zone: private
+  - id: arch
+    kind: system
+    type: system
+    name: arch
+    description: The architecture studio of the organization. It reads the registry to know which repositories
+      there are.
+    external: true
+    url: https://github.com/bash-365/arch
+relations:
+  - from: wf-instance-check
+    to: bamr87-bamr87
+    label: instance-check.yml
+    source: .github/workflows/instance-check.yml
+  - from: maintainer
+    to: registry
+    kind: writes
+    label: lists a repository
+    technology: pull request
+  - from: maintainer
+    to: console
+    label: looks after the repositories
+    technology: browser on the same computer
+  - from: visitor
+    to: profile
+    label: sees who this is and what there is
+    technology: HTTPS
+  - from: profile
+    to: registry
+    kind: reads
+    label: its list of projects
+    technology: tools/dash upgrade
+  - from: console
+    to: registry
+    kind: reads
+    label: which repositories to show
+  - from: console
+    to: overlay
+    kind: reads
+    label: what is different here
+  - from: console
+    to: bamr87-bamr87
+    kind: depends
+    label: is a part of it
+  - from: wf-instance-check
+    to: registry
+    kind: reads
+    label: compares it with the framework
+  - from: wf-instance-check
+    to: overlay
+    kind: reads
+    label: looks for settings that are not known
+  - from: arch
+    to: registry
+    kind: reads
+    label: which repositories to describe
+views:
+  - id: landscape
+    name: Landscape
+    kind: landscape
+  - id: containers
+    name: Containers
+flows:
+  - id: register-a-repository
+    name: Register a repository
+    description: 'The registry is the one list. What others show is made from it. Files: _data/projects.yml, .github/workflows/instance-check.yml,
+      README.md.'
+    steps:
+      - from: maintainer
+        to: registry
+        message: adds a row in a pull request
+      - from: wf-instance-check
+        to: registry
+        message: checks that the row is well formed and agrees with the framework
+      - from: maintainer
+        to: profile
+        message: generates the list of projects again
+      - from: arch
+        to: registry
+        message: makes a design for the new repository at the next refresh
+        kind: async
+qualities:
+  - id: aligned
+    attribute: maintainability
+    scenario: The framework or this instance changes.
+    measure: A check says within a week, and on every pull request, what has drifted apart 
+      (.github/workflows/instance-check.yml).
+    elements:
+      - wf-instance-check
+      - overlay

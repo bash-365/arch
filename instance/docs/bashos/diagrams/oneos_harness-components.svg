@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="756" viewBox="-32 -64 1760 756" role="img" aria-label="bashos: oneos_harness components">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1760" height="756"/>
+<text class="name" x="0" y="-30">bashos: oneos_harness components</text>
+<rect class="grp" x="0" y="0" width="1696" height="660" rx="6"/>
+<text class="name" x="14" y="26">bashos</text>
+<rect class="grp" x="28" y="44" width="1296" height="588" rx="6"/>
+<text class="name" x="42" y="70">oneos_harness</text>
+<path class="line" d="M264 266C676 266 676 134 1088 134" marker-end="url(#tip)"/>
+<path class="line" d="M264 266C504 266 504 266 744 266" marker-end="url(#tip)"/>
+<path class="line" d="M264 266C676 266 676 266 1088 266" marker-end="url(#tip)"/>
+<path class="line" d="M264 266C332 266 332 266 400 266" marker-end="url(#tip)"/>
+<path class="line" d="M264 266C676 266 676 398 1088 398" marker-end="url(#tip)"/>
+<path class="line" d="M952 266C1020 266 1020 134 1088 134" marker-end="url(#tip)"/>
+<path class="line" d="M952 266C1020 266 1020 266 1088 266" marker-end="url(#tip)"/>
+<path class="line" d="M952 266C1020 266 1020 398 1088 398" marker-end="url(#tip)"/>
+<path class="line" d="M608 266C676 266 676 266 744 266" marker-end="url(#tip)"/>
+<path class="line" d="M1324 338C1392 338 1392 338 1460 338" marker-end="url(#tip)"/>
+<rect class="box compute" x="56" y="220" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="246">cli</text>
+<text class="sub t-compute" x="70" y="264">Python</text>
+<text class="sub" x="70" y="280">oneos-vm — start, drive, inspect</text>
+<text class="sub" x="70" y="296">and debug one-os VMs by name.</text>
+<rect class="box compute" x="1088" y="88" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="114">config</text>
+<text class="sub t-compute" x="1102" y="132">Python</text>
+<text class="sub" x="1102" y="148">Paths, firmware locations and</text>
+<text class="sub" x="1102" y="164">acceleration, discovered once …</text>
+<rect class="box compute" x="56" y="512" width="208" height="92" rx="6"/>
+<text class="name" x="70" y="538">netcap</text>
+<text class="sub t-compute" x="70" y="556">Python</text>
+<text class="sub" x="70" y="572">pcap assertions without third-</text>
+<text class="sub" x="70" y="588">party deps: DNS queries/answers…</text>
+<rect class="box compute" x="304" y="512" width="208" height="92" rx="6"/>
+<text class="name" x="318" y="538">overlay</text>
+<text class="sub t-compute" x="318" y="556">Python</text>
+<text class="sub" x="318" y="572">Per-test copy-on-write view of</text>
+<text class="sub" x="318" y="588">the stick, with P1 editing (PLA…</text>
+<rect class="box compute" x="744" y="220" width="208" height="92" rx="6"/>
+<text class="name" x="758" y="246">qemu</text>
+<text class="sub t-compute" x="758" y="264">Python</text>
+<text class="sub" x="758" y="280">VM launcher: firmware profiles,</text>
+<text class="sub" x="758" y="296">USB-on-xHCI stick, target disk,…</text>
+<rect class="box compute" x="1088" y="220" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="246">qga</text>
+<text class="sub t-compute" x="1102" y="264">Python</text>
+<text class="sub" x="1102" y="280">QEMU guest agent client: run</text>
+<text class="sub" x="1102" y="296">commands and move files inside…</text>
+<rect class="box compute" x="400" y="220" width="208" height="92" rx="6"/>
+<text class="name" x="414" y="246">screen</text>
+<text class="sub t-compute" x="414" y="264">Python</text>
+<text class="sub" x="414" y="280">Screen assertions: QMP</text>
+<text class="sub" x="414" y="296">screendump + optional OCR …</text>
+<rect class="box compute" x="1088" y="352" width="208" height="92" rx="6"/>
+<text class="name" x="1102" y="378">serial</text>
+<text class="sub t-compute" x="1102" y="396">Python</text>
+<text class="sub" x="1102" y="412">Serial console as test oracle:</text>
+<text class="sub" x="1102" y="428">wait for a regex in the log QEM…</text>
+<rect class="box edge" x="1460" y="292" width="208" height="92" rx="6"/>
+<text class="name" x="1474" y="318">one-os</text>
+<text class="sub t-edge" x="1474" y="336">Shell, Ventoy</text>
+<text class="sub" x="1474" y="352">Builds a USB stick, a network</text>
+<text class="sub" x="1474" y="368">boot or an image, and uses it t…</text>
+<rect class="tag" x="1338" y="329" width="107" height="17" rx="3"/>
+<text class="sub" x="1392" y="342" text-anchor="middle">tests its images</text>
+</svg>

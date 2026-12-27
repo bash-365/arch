@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1552" height="980" viewBox="-32 -64 1552 980" role="img" aria-label="1984-bookstore: Landscape">
+<style>.box{stroke-width:1.5}.grp{fill-opacity:.07;stroke-width:1.25}.name{font:600 14px 'IBM Plex Sans',system-ui,sans-serif}.sub{font:12px 'IBM Plex Sans',system-ui,sans-serif}.line{fill:none;stroke-width:1.4}.async{stroke-dasharray:6 4}.ext{stroke-dasharray:4 3}.bg,.tag{fill:#eef1f5}.box{fill:#ffffff}.name{fill:#13202e}.sub{fill:#4c5e70}.line{stroke:#51657a}.tip{fill:#51657a}.grp{fill:#5b6470;stroke:#5b6470}.people{stroke:#51606f}.t-people{fill:#51606f}.compute{stroke:#1b5aa3}.t-compute{fill:#1b5aa3}.edge{stroke:#a04a10}.t-edge{fill:#a04a10}.store{stroke:#1c6b56}.t-store{fill:#1c6b56}.message{stroke:#6a3fa0}.t-message{fill:#6a3fa0}@media (prefers-color-scheme:dark){.bg,.tag{fill:#0b1a29}.box{fill:#12263a}.name{fill:#e6eef6}.sub{fill:#a7bacc}.line{stroke:#9fb2c5}.tip{fill:#9fb2c5}.grp{fill:#a9b8c6;stroke:#a9b8c6}.people{stroke:#b3c0cd}.t-people{fill:#b3c0cd}.compute{stroke:#8dbdf2}.t-compute{fill:#8dbdf2}.edge{stroke:#f3ab72}.t-edge{fill:#f3ab72}.store{stroke:#6fd3b4}.t-store{fill:#6fd3b4}.message{stroke:#c5a6f3}.t-message{fill:#c5a6f3}}</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="bg" x="-32" y="-64" width="1552" height="980"/>
+<text class="name" x="0" y="-30">1984-bookstore: Landscape</text>
+<path class="line" d="M896 442C964 442 964 46 1032 46" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C964 442 964 178 1032 178" marker-end="url(#tip)"/>
+<path class="line" d="M208 376C276 376 276 574 344 574" marker-end="url(#tip)"/>
+<path class="line" d="M208 508C276 508 276 574 344 574" marker-end="url(#tip)"/>
+<path class="line" d="M552 574C620 574 620 442 688 442" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C964 442 964 310 1032 310" marker-end="url(#tip)"/>
+<path class="line" d="M1032 310C964 310 964 442 896 442" marker-end="url(#tip)"/>
+<path class="line" d="M1032 442C964 442 964 442 896 442" marker-end="url(#tip)"/>
+<path class="line" d="M1032 574C964 574 964 442 896 442" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C964 442 964 442 1032 442" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C964 442 964 574 1032 574" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C964 442 964 706 1032 706" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C964 442 964 838 1032 838" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 706 1280 706" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 46 1280 46" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 178 1280 178" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 310 1280 310" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 442 1280 442" marker-end="url(#tip)"/>
+<path class="line" d="M552 310C620 310 620 442 688 442" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 574 1280 574" marker-end="url(#tip)"/>
+<path class="line" d="M896 442C1088 442 1088 838 1280 838" marker-end="url(#tip)"/>
+<path class="line" d="M552 442C620 442 620 442 688 442" marker-end="url(#tip)"/>
+<rect class="box compute" x="688" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="702" y="422">1984-bookstore</text>
+<text class="sub t-compute" x="702" y="440">system</text>
+<text class="sub" x="702" y="456">Back from the memory hole: scan,</text>
+<text class="sub" x="702" y="472">catalog, track, search, organiz…</text>
+<rect class="box compute ext" x="1032" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="26">bamr87/bamr87</text>
+<text class="sub t-compute" x="1046" y="44">system</text>
+<text class="sub" x="1046" y="60">The fleet&#x27;s hub. Its shared</text>
+<text class="sub" x="1046" y="76">workflows run in this …</text>
+<rect class="box compute ext" x="1032" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="158">bamr87/.github</text>
+<text class="sub t-compute" x="1046" y="176">system</text>
+<text class="sub" x="1046" y="192">The fleet&#x27;s shared release and</text>
+<text class="sub" x="1046" y="208">publish workflows.</text>
+<rect class="box people" x="0" y="330" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="356">Customer</text>
+<text class="sub t-people" x="14" y="374">person</text>
+<text class="sub" x="14" y="390">Browses, buys, asks about books</text>
+<text class="sub" x="14" y="406">and keeps a list of wanted …</text>
+<rect class="box people" x="0" y="462" width="208" height="92" rx="6"/>
+<text class="name" x="14" y="488">Shop staff</text>
+<text class="sub t-people" x="14" y="506">person</text>
+<text class="sub" x="14" y="522">Catalogs books, runs the till,</text>
+<text class="sub" x="14" y="538">ships orders and manages …</text>
+<rect class="box edge ext" x="344" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="554">Reverse proxy</text>
+<text class="sub t-edge" x="358" y="572">gateway</text>
+<text class="sub" x="358" y="588">Runs on the fleet&#x27;s node, ends</text>
+<text class="sub" x="358" y="604">TLS and passes requests on to …</text>
+<rect class="box compute ext" x="1032" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="290">Stripe</text>
+<text class="sub t-compute" x="1046" y="308">system</text>
+<text class="sub" x="1046" y="324">Takes card payments on its own</text>
+<text class="sub" x="1046" y="340">page and calculates tax. Card …</text>
+<rect class="box compute ext" x="1032" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="422">Shopify</text>
+<text class="sub t-compute" x="1046" y="440">system</text>
+<text class="sub" x="1046" y="456">A sales channel: listings go</text>
+<text class="sub" x="1046" y="472">out, orders come back.</text>
+<rect class="box compute ext" x="1032" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="554">eBay</text>
+<text class="sub t-compute" x="1046" y="572">system</text>
+<text class="sub" x="1046" y="588">A sales channel, and a source of</text>
+<text class="sub" x="1046" y="604">market prices.</text>
+<rect class="box compute ext" x="1032" y="660" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="686">AbeBooks</text>
+<text class="sub t-compute" x="1046" y="704">system</text>
+<text class="sub" x="1046" y="720">A sales channel: inventory goes</text>
+<text class="sub" x="1046" y="736">out, orders come back.</text>
+<rect class="box compute ext" x="1032" y="792" width="208" height="92" rx="6"/>
+<text class="name" x="1046" y="818">Biblio</text>
+<text class="sub t-compute" x="1046" y="836">system</text>
+<text class="sub" x="1046" y="852">A sales channel fed by file</text>
+<text class="sub" x="1046" y="868">uploads.</text>
+<rect class="box compute ext" x="1280" y="0" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="26">Open Library</text>
+<text class="sub t-compute" x="1294" y="44">system</text>
+<text class="sub" x="1294" y="60">Book data, covers and links to</text>
+<text class="sub" x="1294" y="76">price offers. No key needed.</text>
+<rect class="box compute ext" x="1280" y="132" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="158">Google Books</text>
+<text class="sub t-compute" x="1294" y="176">system</text>
+<text class="sub" x="1294" y="192">Second source of book data, used</text>
+<text class="sub" x="1294" y="208">when Open Library has nothing …</text>
+<rect class="box compute ext" x="1280" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="290">Claude API</text>
+<text class="sub t-compute" x="1294" y="308">system</text>
+<text class="sub" x="1294" y="324">Answers customers&#x27; questions</text>
+<text class="sub" x="1294" y="340">about books when it is chosen a…</text>
+<rect class="box compute ext" x="1280" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="422">Ollama</text>
+<text class="sub t-compute" x="1294" y="440">model</text>
+<text class="sub" x="1294" y="456">Makes the vectors for search by</text>
+<text class="sub" x="1294" y="472">meaning and can answer …</text>
+<rect class="box store ext" x="1280" y="528" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="554">Neo4j</text>
+<text class="sub t-store" x="1294" y="572">database</text>
+<text class="sub" x="1294" y="588">The book graph, loaded from the</text>
+<text class="sub" x="1294" y="604">mirror and the shop&#x27;s catalog. …</text>
+<rect class="box compute ext" x="1280" y="660" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="686">Mail server</text>
+<text class="sub t-compute" x="1294" y="704">system</text>
+<text class="sub" x="1294" y="720">Sends order and want-list</text>
+<text class="sub" x="1294" y="736">emails.</text>
+<rect class="box store ext" x="1280" y="792" width="208" height="92" rx="6"/>
+<text class="name" x="1294" y="818">Backup bucket</text>
+<text class="sub t-store" x="1294" y="836">storage</text>
+<text class="sub" x="1294" y="852">Google Cloud Storage bucket for</text>
+<text class="sub" x="1294" y="868">copies of the backups. Optional.</text>
+<rect class="box compute ext" x="344" y="264" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="290">ocrmd</text>
+<text class="sub t-compute" x="358" y="308">system</text>
+<text class="sub" x="358" y="324">Scans book pages and sends their</text>
+<text class="sub" x="358" y="340">text to the shop.</text>
+<rect class="box people" x="344" y="396" width="208" height="92" rx="6"/>
+<text class="name" x="358" y="422">Reviewer</text>
+<text class="sub t-people" x="358" y="440">person</text>
+<text class="sub" x="358" y="456">Looks at the review copy of the</text>
+<text class="sub" x="358" y="472">shop before production is there.</text>
+<rect class="tag" x="901" y="235" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="248" text-anchor="middle">standard-ci.yml, r…</text>
+<rect class="tag" x="926" y="301" width="76" height="17" rx="3"/>
+<text class="sub" x="964" y="314" text-anchor="middle">publish.yml</text>
+<rect class="tag" x="222" y="466" width="107" height="17" rx="3"/>
+<text class="sub" x="276" y="479" text-anchor="middle">browses and buys</text>
+<rect class="tag" x="232" y="532" width="89" height="17" rx="3"/>
+<text class="sub" x="276" y="545" text-anchor="middle">runs the shop</text>
+<rect class="tag" x="560" y="499" width="120" height="17" rx="3"/>
+<text class="sub" x="620" y="512" text-anchor="middle">passes requests on</text>
+<rect class="tag" x="904" y="367" width="120" height="17" rx="3"/>
+<text class="sub" x="964" y="380" text-anchor="middle">creates checkouts…</text>
+<rect class="tag" x="901" y="367" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="380" text-anchor="middle">reports payments (…</text>
+<rect class="tag" x="901" y="433" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="446" text-anchor="middle">reports orders (we…</text>
+<rect class="tag" x="901" y="499" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="512" text-anchor="middle">reports deleted ac…</text>
+<rect class="tag" x="901" y="433" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="446" text-anchor="middle">syncs listings and…</text>
+<rect class="tag" x="901" y="499" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="512" text-anchor="middle">syncs listings and…</text>
+<rect class="tag" x="901" y="565" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="578" text-anchor="middle">syncs listings and…</text>
+<rect class="tag" x="901" y="631" width="126" height="17" rx="3"/>
+<text class="sub" x="964" y="644" text-anchor="middle">uploads the invent…</text>
+<rect class="tag" x="1047" y="565" width="82" height="17" rx="3"/>
+<text class="sub" x="1088" y="578" text-anchor="middle">sends emails</text>
+<rect class="tag" x="1006" y="235" width="163" height="17" rx="3"/>
+<text class="sub" x="1088" y="248" text-anchor="middle">looks up books and covers</text>
+<rect class="tag" x="1041" y="301" width="95" height="17" rx="3"/>
+<text class="sub" x="1088" y="314" text-anchor="middle">looks up books</text>
+<rect class="tag" x="979" y="367" width="219" height="17" rx="3"/>
+<text class="sub" x="1088" y="380" text-anchor="middle">answers questions about books (op…</text>
+<rect class="tag" x="979" y="433" width="219" height="17" rx="3"/>
+<text class="sub" x="1088" y="446" text-anchor="middle">makes vectors and answers (option…</text>
+<rect class="tag" x="557" y="367" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="380" text-anchor="middle">sends scanned pages</text>
+<rect class="tag" x="1022" y="499" width="132" height="17" rx="3"/>
+<text class="sub" x="1088" y="512" text-anchor="middle">walks the book graph</text>
+<rect class="tag" x="997" y="631" width="182" height="17" rx="3"/>
+<text class="sub" x="1088" y="644" text-anchor="middle">copies the backup (optional)</text>
+<rect class="tag" x="557" y="433" width="126" height="17" rx="3"/>
+<text class="sub" x="620" y="446" text-anchor="middle">looks the shop over</text>
+</svg>

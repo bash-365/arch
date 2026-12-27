@@ -2,7 +2,11 @@
   "mcpServers": {
     "arch": {
       "command": "backend/.venv/bin/archstudio",
-      "args": ["mcp"]
+      "args": [
+        "mcp",
+        "--repo",
+        "."
+      ]
     }
   }
 }
